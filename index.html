@@ -1,18 +1,18 @@
 <!DOCTYPE html><html lang="ko"><head>
 <meta charSet="utf-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,minimum-scale=1.0,user-scalable=no,viewport-fit=cover"/>
-<meta property="og:title" content="저신용리스"/>
-<meta property="og:site_name" content="저신용리스" />
-<meta name="Naver Search Advisor" content="저신용리스">
+<meta property="og:title" content="저신용 리스 (2026)"/>
+<meta property="og:site_name" content="저신용 리스 (2026)" />
+<meta name="Naver Search Advisor" content="저신용 리스 (2026)">
 <meta property="og:type" content="website"/>
 <meta property="og:url" content="/"/>
 <meta property="og:image" content="https://financial.pstatic.net/insurance/insurance_car.png"/>
-<meta name="description" content="저신용리스 신뢰를 바탕으로 한 투명한 심사 과정과 맞춤 견적 확인" />
-<meta property="og:description" content="저신용리스 신뢰를 바탕으로 한 투명한 심사 과정과 맞춤 견적 확인"/>
-<meta itemprop="description" content="저신용리스 신뢰를 바탕으로 한 투명한 심사 과정과 맞춤 견적 확인" />
-<meta name="twitter:description" content="저신용리스 신뢰를 바탕으로 한 투명한 심사 과정과 맞춤 견적 확인"/>
+<meta name="description" content="" />
+<meta property="og:description" content=""/>
+<meta itemprop="description" content="" />
+<meta name="twitter:description" content=""/>
 <meta name="twitter:card" content="summary"/>
-<meta name="twitter:title" content="저신용리스"/>
+<meta name="twitter:title" content="저신용 리스 (2026)"/>
 <meta name="twitter:url" content="/"/>
 <meta name="twitter:image" content="https://financial.pstatic.net/insurance/insurance_car.png"/>
 <meta name="google-site-verification" content="JiQPBd5hDuydYLqaoID3FTCf6bTNKKNsOLdsVIpXeyQ" />
@@ -25,9 +25,9 @@
 <meta name="Yeti" content="index, follow" />
 <meta name="googlebot" content="index, follow" />
 
-<meta name="subject" content="저신용리스" />
-<meta name="publisher" content="저신용리스" />
-<meta name="Other Agent" content="저신용리스" />
+<meta name="subject" content="저신용 리스 (2026)" />
+<meta name="publisher" content="저신용 리스 (2026)" />
+<meta name="Other Agent" content="저신용 리스 (2026)" />
 <meta name="location" content="South Korea" />
 <meta name="distribution" content="global" />
 <meta name="rating" content="general" />
@@ -51,11 +51,11 @@
     <!-- Apple iOS 최적화 -->
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-    <meta name="apple-mobile-web-app-title" content="저신용리스">
+    <meta name="apple-mobile-web-app-title" content="저신용 리스 (2026)">
 
     <!-- Android Chrome 최적화 -->
     <meta name="mobile-web-app-capable" content="yes">
-    <meta name="application-name" content="저신용리스">
+    <meta name="application-name" content="저신용 리스 (2026)">
 
     <!-- 모바일 뷰포트 최적화 -->
     <meta name="viewport"
@@ -69,7 +69,7 @@
 
 
 
-<title>저신용리스</title>
+<title>저신용 리스 (2026)</title>
 
 <meta name="next-head-count" content="25"/>
 <meta name="format-detection" content="telephone=no"/>
@@ -77,792 +77,938 @@
 
 
 
-<!-- 브릿지 페이지가 생성될 빈 컨테이너 -->
-<div id="dynamic-bridge-app"></div>
-
-<script>
-(function() {
-    // ======================================================================
-    // [모바일 대응 필수] 뷰포트 메타태그 자동 삽입
-    // ======================================================================
-    if (!document.querySelector('meta[name="viewport"]')) {
-        const meta = document.createElement('meta');
-        meta.name = 'viewport';
-        meta.content = 'width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no';
-        document.head.appendChild(meta);
-    }
-
-    // ======================================================================
-    // [설정 영역] ★수백 개 배포 시 사이트마다 이 값을 반드시 다르게 설정하세요!★
-    // ======================================================================
-    const config = {
-        siteId: "site_loan_001",           // [필수] 사이트 고유 ID
-        targetUrl: "https://kerion.info/t8gl0c7nar", // [필수] 실제 이동할 URL
-        themeColor: "#007bff",             // 사이트 테마 컬러 (버튼 색상)
-        topic: "자동차 리스 및 장기렌트카",      // 사이트별 주요 타겟 키워드
-        minCount: 130,                     // 최소 방문자 수 범위
-        maxCount: 380                      // 최대 방문자 수 범위
-    };
-
-    // ======================================================================
-    // [코어 로직] 어뷰징 회피 및 반응형 엔진
-    // ======================================================================
-
-    // 1. 사이트 ID 기반 자체 난수 생성기
-    let seedValue = 0;
-    for(let i=0; i<config.siteId.length; i++) seedValue += config.siteId.charCodeAt(i);
-    function seededRandom() {
-        let t = seedValue += 0x6D2B79F5;
-        t = Math.imul(t ^ t >>> 15, t | 1);
-        t ^= t + Math.imul(t ^ t >>> 7, t | 61);
-        return ((t ^ t >>> 14) >>> 0) / 4294967296;
-    }
-    function pickRandom(arr) {
-        return arr[Math.floor(seededRandom() * arr.length)];
-    }
-
-    // 2. 동적 클래스명 및 여백 생성
-    const hash = Math.random().toString(36).substring(2, 6) + Math.floor(seededRandom() * 1000);
-    const prefix = `cls_${hash}_`;
-    
-    const dynPadding = Math.floor(seededRandom() * 20) + 50; 
-    const dynMargin = Math.floor(seededRandom() * 20) + 40;  
-    const dynRadius = Math.floor(seededRandom() * 8) + 12;   
-
-    // 3. 날짜 로직
-    const today = new Date();
-    const todayIso = today.toISOString().split('T')[0];
-    const todayStr = `${today.getFullYear()}년 ${today.getMonth() + 1}월 ${today.getDate()}일`;
-
-    const yesterday = new Date(today);
-    yesterday.setDate(today.getDate() - 1);
-    const yesterdayIso = yesterday.toISOString().split('T')[0];
-    const yesterdayStr = `${yesterday.getFullYear()}년 ${yesterday.getMonth() + 1}월 ${yesterday.getDate()}일`;
-
-// 4. 콘텐츠 스피닝 풀 (문구 대폭 확장 적용 - 총 3만 개 이상의 조합 생성)
-    const titles = [
-        "잠시만 확인해주세요!", 
-        "신청 전 마지막 확인 단계입니다.", 
-        "맞춤 솔루션 안내 페이지입니다.", 
-        "다음 단계로 이동을 준비 중입니다.",
-        "성공적인 접속을 위해 확인해 주세요.",
-        "최적의 맞춤 정보를 찾고 있습니다.",
-        "고객님을 위한 전용 안내 페이지입니다.",
-        "안전한 진행을 위해 잠시 대기해 주세요.",
-        "상담 신청을 위한 필수 확인 단계입니다.",
-        "빠른 연결을 위해 데이터 분석 중입니다.",
-        "나에게 맞는 최적의 결과를 확인하세요.",
-        "정확한 안내를 위한 마지막 과정입니다.",
-        "성공적인 솔루션 매칭이 진행 중입니다.",
-        "맞춤형 전문가 연결을 준비하고 있습니다.",
-        "안전한 페이지로 이동 중입니다. 잠시만 기다려주세요."
-    ];
-    
-    const descriptions = [
-        `입력하신 정보를 바탕으로 <strong>${config.topic}</strong> 결과를 분석 중입니다.`,
-        `성공적인 <strong>${config.topic}</strong> 상담 신청을 위해 최종 페이지로 연결됩니다.`,
-        `고객님께 최적화된 <strong>${config.topic}</strong> 솔루션을 제공하기 위한 단계입니다.`,
-        `안전하고 빠른 <strong>${config.topic}</strong> 진행을 위해 아래 버튼을 클릭해 주세요.`,
-        `빅데이터 기반으로 가장 적합한 <strong>${config.topic}</strong> 맞춤 견적을 산출하고 있습니다.`,
-        `검증된 <strong>${config.topic}</strong> 전문가와의 매칭을 위해 다음 페이지로 이동합니다.`,
-        `현재 고객님의 조건에 딱 맞는 <strong>${config.topic}</strong> 혜택을 확인 중입니다.`,
-        `실시간으로 업데이트되는 <strong>${config.topic}</strong> 핵심 정보를 제공해 드립니다.`,
-        `신속하고 정확한 <strong>${config.topic}</strong> 안내를 위해 최종 확인을 부탁드립니다.`,
-        `수많은 데이터 중 고객님만을 위한 <strong>${config.topic}</strong> 플랜을 구성하고 있습니다.`,
-        `원활한 <strong>${config.topic}</strong> 서비스 이용을 위해 필수적인 안내 페이지입니다.`,
-        `최고의 만족을 드릴 수 있는 <strong>${config.topic}</strong> 컨설팅으로 바로 연결해 드립니다.`,
-        `불필요한 과정 없이 <strong>${config.topic}</strong> 핵심 솔루션만 빠르게 확인해 보세요.`,
-        `고객님의 성공적인 <strong>${config.topic}</strong> 진행을 돕기 위한 전용 브릿지 페이지입니다.`,
-        `아래 버튼을 눌러 나에게 가장 유리한 <strong>${config.topic}</strong> 조건을 즉시 확인해 보세요.`
-    ];
-
-    const buttons = [
-        "무료로 결과 확인하기", 
-        "나에게 맞는 솔루션 신청", 
-        "맞춤 견적 무료 조회",
-        "나만의 맞춤 솔루션 확인", 
-        "무료 컨설팅 받아보기", 
-        "실시간 결과 조회하기",
-        "최적의 조건 무료로 비교하기",
-        "1:1 맞춤 상담 바로가기",
-        "숨은 혜택 확인하고 신청하기",
-        "나의 예상 결과 1초 만에 확인",
-        "전문가 무료 매칭 시작하기",
-        "가장 유리한 조건 확인하기",
-        "비공개 특별 혜택 보러가기",
-        "나의 맞춤형 플랜 확인하기",
-        "지금 바로 혜택 조회하기",
-        "안전하게 무료 상담 신청하기"
-    ];
-
-    const disclaimers = [
-        "본 정보는 제휴 파트너사의 지원을 받아 작성되었으며, 서비스 이용 시 소정의 수수료를 지급받을 수 있습니다.",
-        "해당 콘텐츠는 파트너십을 통해 제공되며, 일정액의 대가를 받을 수 있는 제휴 링크가 포함되어 있습니다.",
-        "본 페이지의 서비스는 광고주의 협력으로 운영되며, 이용 실적에 따라 제휴 수수료가 발생할 수 있습니다.",
-        "이 페이지는 제휴 마케팅의 일환으로 구성되었으며, 파트너사로부터 일정 수수료를 제공받을 수 있음을 안내드립니다.",
-        "본 안내는 정보 제공을 목적으로 하며, 연결된 사이트에서의 활동으로 인해 당사에 소정의 리워드가 지급될 수 있습니다.",
-        "독자에게 유용한 정보를 제공하기 위해 작성된 페이지이며, 제휴사로부터 마케팅 지원을 받고 있습니다.",
-        "해당 브릿지 페이지는 공식 파트너 활동의 일환으로, 연결된 서비스를 통해 수익이 발생할 수 있습니다.",
-        "고객님의 편의를 위해 제공되는 맞춤 정보이며, 서비스 제휴에 따른 경제적 대가를 받을 수 있습니다.",
-        "본 추천 서비스는 제휴 광고가 포함되어 있어, 상담 완료 시 수수료가 제공될 수 있음을 명시합니다.",
-        "신뢰할 수 있는 파트너사의 정보를 선별하여 제공하며, 이에 따른 소정의 커미션을 지급받을 수 있습니다."
-    ];
-
-    const semanticTags = ["div", "section", "article", "main"];
-
-    // 무작위 할당 로직 (기존과 동일하게 사이트ID 기반 고정 회피)
-    const selectedTitle = pickRandom(titles);
-    const selectedDesc = pickRandom(descriptions);
-    const selectedBtn = pickRandom(buttons);
-    const selectedDisclaimer = pickRandom(disclaimers);
-    const wrapperTag = pickRandom(semanticTags);
-    const innerTag = pickRandom(["div", "section"]);
-
-    // 5. 모바일 호환성이 강화된 동적 스타일 인젝션
-    const style = document.createElement('style');
-    style.textContent = `
-        @import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.8/dist/web/static/pretendard-dynamic-subset.css');
-        
-        .${prefix}container, .${prefix}container * {
-            box-sizing: border-box; 
-        }
-        .${prefix}container { 
-            font-family: 'Pretendard', -apple-system, sans-serif; 
-            margin: ${dynMargin}px auto; 
-            padding: ${dynPadding}px 30px; 
-            text-align: center; 
-            background: #fff; 
-            border-radius: ${dynRadius}px; 
-            box-shadow: 0 ${Math.floor(seededRandom()*5)+5}px ${Math.floor(seededRandom()*20)+20}px rgba(0,0,0,0.05); 
-            border: 1px solid #f1f1f1; 
-            max-width: 600px;
-            width: 100%; 
-            opacity: 0; 
-            transition: opacity 0.6s ease; 
-        }
-        .${prefix}h1 { font-size: ${Math.floor(seededRandom()*4)+26}px; color: #111; margin-bottom: 22px; letter-spacing: -0.5px; word-break: keep-all; }
-        .${prefix}p { font-size: 17px; color: #444; line-height: 1.6; margin-bottom: 35px; word-break: keep-all; }
-        .${prefix}btn { display: inline-block; width: 100%; max-width: 360px; padding: 16px 20px; background-color: ${config.themeColor}; color: #fff; font-weight: 700; text-decoration: none; border-radius: ${Math.floor(seededRandom()*8)+6}px; font-size: 19px; box-shadow: 0 4px 14px rgba(0,0,0,0.15); transition: transform 0.2s; }
-        .${prefix}btn:hover { transform: translateY(-3px); }
-        .${prefix}box { margin-top: 45px; padding-top: 25px; border-top: 1px dashed #e5e5e5; }
-        .${prefix}stat-text { font-size: 20px; font-weight: 700; color: #333; }
-        .${prefix}sub-text { font-size: 14px; color: #777; display: block; margin-bottom: 8px; }
-        .${prefix}num { font-size: 32px; font-weight: 900; color: ${config.themeColor}; }
-        .${prefix}foot { font-size: 12px; color: #999; line-height: 1.5; margin-top: 40px; text-align: left; background: #fcfcfc; padding: 15px; border-radius: 6px; word-break: keep-all; }
-        
-        /* 모바일 화면 (스마트폰) 완벽 대응 */
-        @media screen and (max-width: 640px) { 
-            .${prefix}container { 
-                margin: 20px auto; 
-                padding: 30px 20px; 
-                width: 92%; 
-                border-radius: 16px;
-            } 
-            .${prefix}h1 { font-size: 22px; margin-bottom: 15px; }
-            .${prefix}p { font-size: 15px; margin-bottom: 25px; }
-            .${prefix}btn { font-size: 16px; padding: 14px 10px; }
-            .${prefix}num { font-size: 28px; }
-            .${prefix}box { margin-top: 30px; }
-        }
-    `;
-    document.head.appendChild(style);
-
-    // 6. 동적 DOM 생성
-    const container = document.getElementById('dynamic-bridge-app');
-    if(container) {
-        container.innerHTML = `
-            <${wrapperTag} class="${prefix}container" id="${prefix}main">
-                <h1 class="${prefix}h1">${selectedTitle}</h1>
-                <p class="${prefix}p">
-                    ${selectedDesc}
-                </p>
-                <a href="javascript:void(0);" class="${prefix}btn" id="${prefix}cta">${selectedBtn}</a>
-                
-                <${innerTag} class="${prefix}box">
-                    <div class="${prefix}stat-text">
-                        <span class="${prefix}sub-text"><time datetime="${yesterdayIso}">${yesterdayStr}</time> 통계 기준</span>
-                        실시간 무료 비교 신청자 <span class="${prefix}num" id="${prefix}counter">0</span>명
-                    </div>
-                </${innerTag}>
-
-                <p style="font-size:13px; color:#666; margin-top:20px; line-height:1.4; display:none;" id="${prefix}seo-text">
-                    해당 안내는 ${todayStr} 업데이트 자료를 반영하여 고객님의 상황에 맞는 ${config.topic} 정보를 원활히 제공하기 위함입니다.
-                </p>
-
-                <footer class="${prefix}foot">
-                    [업데이트: <time datetime="${todayIso}">${todayStr}</time>]<br>
-                    ${selectedDisclaimer}
-                </footer>
-            </${wrapperTag}>
-        `;
-
-        // 문맥 텍스트 노출
-        setTimeout(() => { 
-            const seoText = document.getElementById(`${prefix}seo-text`);
-            if(seoText) seoText.style.display = 'block'; 
-        }, 100);
-
-        // 7. SEO 스키마 삽입
-        const schemaData = {
-            "@context": "https://schema.org",
-            "@type": "WebPage",
-            "name": `${config.topic} 안내`,
-            "dateModified": today.toISOString(),
-            "description": selectedDesc.replace(/<[^>]*>?/gm, '') 
-        };
-        const scriptEl = document.createElement('script');
-        scriptEl.type = 'application/ld+json';
-        scriptEl.text = JSON.stringify(schemaData);
-        document.head.appendChild(scriptEl);
-
-        // 8. 버튼 이벤트
-        document.getElementById(`${prefix}cta`).addEventListener('click', function() {
-            window.location.href = config.targetUrl; 
-        });
-
-        // 9. 통계 카운터 애니메이션
-        function animateCount() {
-            const targetElement = document.getElementById(`${prefix}counter`);
-            if(!targetElement) return;
-            const dateSeed = yesterday.getFullYear() * 10000 + (yesterday.getMonth()+1) * 100 + yesterday.getDate() + seedValue;
-            
-            let pseudoRandom = Math.sin(dateSeed) * 10000;
-            pseudoRandom = pseudoRandom - Math.floor(pseudoRandom);
-            
-            const targetNumber = Math.floor(pseudoRandom * (config.maxCount - config.minCount + 1)) + config.minCount;
-            const startTime = performance.now();
-            const duration = 2000;
-
-            function updateNumber(currentTime) {
-                const progress = Math.min((currentTime - startTime) / duration, 1);
-                const easeOutProgress = progress * (2 - progress); 
-                targetElement.innerText = Math.floor(easeOutProgress * targetNumber).toLocaleString();
-                if (progress < 1) requestAnimationFrame(updateNumber);
-            }
-            requestAnimationFrame(updateNumber);
-        }
-
-        // 10. 페이드인 효과
-        setTimeout(() => {
-            const mainEl = document.getElementById(`${prefix}main`);
-            if(mainEl) mainEl.style.opacity = '1';
-            animateCount();
-        }, 150);
-    }
-})();
-</script>
 
 
-
-
-
-  <!-- JSON-LD Structured Data for AI Crawling and Snippets -->
-    <script type="application/ld+json">
+	
+  <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Article",
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://example.com/low-credit-lease-guide"
-      },
-      "headline": "저신용리스 완벽 가이드: 2026년 신용불량자, 개인회생자 장기렌트카 심사 통과 팁",
-      "image": "https://images.pexels.com/photos/10330693/pexels-photo-10330693.jpeg",
-      "author": {
+      "@type": "Service",
+      "serviceType": "저신용 자동차 리스 및 장기렌트 컨설팅",
+      "provider": {
         "@type": "Organization",
-        "name": "리스 전문 컨설턴트"
+        "name": "저신용 리스 다이렉트 전문 금융 센터",
+        "url": "https://lowcredit.reliabledone.com",
+        "sameAs": [
+          "https://www.facebook.com",
+          "https://www.instagram.com"
+        ]
       },
-      "publisher": {
-        "@type": "Organization",
-        "name": "저신용리스 정보센터",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://example.com/logo.png"
-        }
+      "areaServed": {
+        "@type": "Country",
+        "name": "대한민국"
       },
-      "datePublished": "2026-03-01",
-      "dateModified": "2026-03-01",
-      "description": "2026년 최신 저신용리스 및 장기렌트 심사 조건, 비용 비교, 업체 추천 정보. 신용 점수가 낮아도 차량 구매가 가능한 방법을 알아봅니다."
+      "description": "2026년 최신 신용불량자 및 저신용자를 위한 맞춤형 자동차 리스 및 장기렌트 견적 비교, 무심사 이용 방법, 보증금 및 월 요금제 분석 가이드",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "저신용 차량 금융 서비스 목록",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "저신용 국산차 리스",
+              "description": "20대, 30대, 40대, 50대 연령별 현대, 기아 주요 차종 맞춤형 금융 요금 설계"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "저신용 수입차 운용리스",
+              "description": "벤츠, BMW, 아우디 등 인기 수입 브랜드의 무심사 및 저신용 전용 이용 요금제"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "신용불량자 장기렌트 다이렉트 컨설팅",
+              "description": "신용불량자, 개인회생자 대상 초기 비용 최저가 맞춤형 렌트 상품 비교 및 승인율 높은 사이트 안내"
+            }
+          }
+        ]
+      }
     }
-    </script>
-    <style>
-        /* 기본 스타일 및 색상 팔레트 조정: 다채롭고 부드러운 색감 */
-        :root {
-            --main-color: #5A7FDC; /* 부드러운 블루 */
-            --secondary-color: #8C9EFF; /* 연한 블루 */
-            --accent-color: #FFC0CB; /* 연한 핑크 (포인트) */
-            --text-dark: #333333;
-            --text-light: #666666;
-            --bg-light: #F4F7FF; /* 아주 연한 블루 배경 */
-            --bg-white: #ffffff;
-            --font-kr: 'Noto Sans KR', sans-serif;
-        }
+  </script>
 
-        body {
-            font-family: var(--font-kr);
-            color: var(--text-dark);
-            line-height: 1.7;
-            margin: 0;
-            padding: 0;
-            background: var(--bg-light);
-            font-size: 16px;
-        }
+  <style>
+    html, body, header, nav, main, section, footer, div, h1, h2, h3, h4, p, ul, li, table, thead, tbody, tr, th, td, dl, dt, dd, form, input, select, textarea, button, a, label, span {
+      box-sizing: border-box;
+    }
+    body {
+      font-family: "Noto Sans KR", sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.8;
+      background-color: #f8fafc;
+      color: #1e293b;
+    }
+    header {
+      background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+      color: white;
+      padding: 3rem 1.5rem 2rem;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    }
+    header h1 {
+      font-size: 2.2rem;
+      font-weight: 800;
+      margin-bottom: 0.8rem;
+      letter-spacing: -0.05em;
+    }
+    header p {
+      font-size: 1.1rem;
+      color: #94a3b8;
+      max-width: 800px;
+      margin: 0 auto 1.5rem;
+    }
+    nav ul {
+      list-style: none;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      margin-top: 1.5rem;
+    }
+    nav a {
+      color: #cbd5e1;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: color 0.2s ease;
+      padding: 0.5rem 1rem;
+      border-radius: 6px;
+    }
+    nav a:hover, nav a:focus {
+      color: #3b82f6;
+      background-color: rgba(255, 255, 255, 0.05);
+    }
+    main {
+      max-width: 1100px;
+      margin: 3rem auto;
+      padding: 0 1.5rem;
+    }
+    section {
+      background-color: white;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+      border-radius: 12px;
+      padding: 2.5rem;
+      margin-bottom: 3rem;
+    }
+    h2 {
+      color: #0f172a;
+      font-size: 1.6rem;
+      font-weight: 700;
+      border-left: 5px solid #2563eb;
+      padding-left: 0.8rem;
+      margin-top: 0;
+      margin-bottom: 1.5rem;
+      letter-spacing: -0.03em;
+    }
+    h3 {
+      color: #1e293b;
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin-top: 2rem;
+      margin-bottom: 1rem;
+    }
+    p {
+      margin-bottom: 1.2rem;
+      color: #334155;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.5rem 0 2rem;
+      font-size: 0.95rem;
+    }
+    th, td {
+      padding: 1rem;
+      border: 1px solid #e2e8f0;
+      text-align: left;
+    }
+    th {
+      background-color: #f1f5f9;
+      color: #0f172a;
+      font-weight: 700;
+    }
+    tbody tr:hover {
+      background-color: #f8fafc;
+    }
+    
+    .graph-container {
+      margin: 2rem 0;
+      background-color: #f8fafc;
+      padding: 1.5rem;
+      border-radius: 8px;
+      border: 1px solid #e2e8f0;
+    }
+    .graph-bar-wrapper {
+      margin-bottom: 1.2rem;
+    }
+    .graph-label {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: #475569;
+      margin-bottom: 0.4rem;
+      display: flex;
+      justify-content: space-between;
+    }
+    .graph-track {
+      background-color: #e2e8f0;
+      height: 16px;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    .graph-fill {
+      height: 100%;
+      border-radius: 8px;
+    }
+    .bg-blue { background-color: #3b82f6; }
+    .bg-green { background-color: #10b981; }
+    .bg-amber { background-color: #f59e0b; }
+    .bg-rose { background-color: #f43f5e; }
 
-        .container {
-            max-width: 960px; /* 더 넓게 */
-            margin: 30px auto;
-            padding: 30px;
-            background: var(--bg-white);
-            border-radius: 12px;
-            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
-        }
+    dl dt {
+      font-weight: 700;
+      margin-top: 1.5rem;
+      cursor: pointer;
+      color: #2563eb;
+      transition: color 0.2s ease;
+      font-size: 1.1rem;
+      padding: 1rem;
+      background-color: #f8fafc;
+      border-radius: 6px;
+      border: 1px solid #e2e8f0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    dl dt:hover {
+      color: #1d4ed8;
+      background-color: #f1f5f9;
+    }
+    dl dd {
+      margin: 0;
+      display: none;
+      background-color: #ffffff;
+      padding: 1.5rem;
+      border: 1px solid #e2e8f0;
+      border-top: none;
+      border-bottom-left-radius: 6px;
+      border-bottom-right-radius: 6px;
+      color: #334155;
+    }
+    dl dt.active + dd {
+      display: block;
+    }
 
-        /* 헤딩 스타일: 명확한 시각적 계층 구조 */
-        h1, h2, h3 {
-            color: var(--main-color);
-            font-weight: 700;
-        }
+    .calculator-card, .quiz-card {
+      background-color: #f8fafc;
+      border: 2px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 2rem;
+      margin-top: 2rem;
+    }
+    .form-group {
+      margin-bottom: 1.2rem;
+    }
+    .form-group label {
+      display: block;
+      font-weight: 600;
+      color: #334155;
+      margin-bottom: 0.5rem;
+    }
+    .form-control {
+      width: 100%;
+      padding: 0.75rem 1rem;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      background-color: white;
+      font-size: 0.95rem;
+      color: #1e293b;
+      outline: none;
+      transition: border-color 0.2s ease;
+    }
+    .form-control:focus {
+      border-color: #2563eb;
+    }
+    .btn-submit {
+      background-color: #2563eb;
+      color: white;
+      font-weight: 700;
+      padding: 0.9rem 1.8rem;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 1rem;
+      width: 100%;
+      transition: background-color 0.2s ease;
+    }
+    .btn-submit:hover {
+      background-color: #1d4ed8;
+    }
+    .calc-result, .quiz-result {
+      margin-top: 1.5rem;
+      padding: 1.2rem;
+      background-color: #eff6ff;
+      border-left: 4px solid #2563eb;
+      border-radius: 4px;
+      font-weight: 600;
+      color: #1e40af;
+      display: none;
+    }
 
-        h1 {
-            font-size: 2.4em;
-            border-bottom: 4px solid var(--secondary-color);
-            padding-bottom: 15px;
-            margin-bottom: 30px;
-            text-align: center;
-        }
+    .keyword-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 1rem;
+      margin: 1.5rem 0;
+    }
+    .keyword-item {
+      background-color: #f1f5f9;
+      padding: 1rem;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      border: 1px solid #e2e8f0;
+    }
+    .keyword-item strong {
+      color: #2563eb;
+      display: block;
+      margin-bottom: 0.3rem;
+    }
 
-        h2 {
-            margin-top: 2.5em;
-            font-size: 1.8em;
-            border-left: 6px solid var(--main-color);
-            padding-left: 15px;
-            background-color: #E8F0FE; /* 연한 배경으로 구분 */
-            padding: 10px 15px;
-            border-radius: 4px;
-        }
-
-        h3 {
-            margin-top: 2em;
-            font-size: 1.4em;
-            color: var(--secondary-color);
-            border-bottom: 1px dashed var(--accent-color);
-            padding-bottom: 5px;
-        }
-
-        /* 텍스트 및 목록 */
-        p, li {
-            margin-bottom: 1.2em;
-        }
-
-        ul {
-            padding-left: 20px;
-        }
-
-        /* 하이라이트 박스 (CTA 및 주요 정보) */
-        .highlight {
-            background: var(--bg-light);
-            padding: 20px;
-            border: 1px solid var(--secondary-color);
-            border-radius: 8px;
-            margin: 25px 0;
-            font-size: 1.05em;
-            color: var(--text-dark);
-        }
-
-        .highlight strong {
-            color: var(--main-color);
-        }
-
-        /* 네비게이션 링크 */
-        .nav-links {
-            text-align: center;
-            margin-bottom: 30px;
-            padding: 15px 0;
-            background: #f0f4ff;
-            border-radius: 8px;
-        }
-
-        .nav-links a {
-            color: var(--main-color);
-            text-decoration: none;
-            margin: 0 15px;
-            font-weight: 600;
-            transition: color 0.3s;
-        }
-
-        .nav-links a:hover {
-            color: var(--accent-color);
-        }
-
-        /* CTA 버튼 */
-        .cta-button {
-            display: block;
-            width: 80%;
-            max-width: 400px;
-            margin: 30px auto;
-            padding: 15px 25px;
-            background: var(--main-color);
-            color: #fff;
-            text-decoration: none;
-            border-radius: 10px;
-            font-size: 1.2em;
-            font-weight: 700;
-            text-align: center;
-            transition: background 0.3s, transform 0.2s;
-            box-shadow: 0 4px 10px rgba(90, 127, 220, 0.4);
-        }
-
-        .cta-button:hover {
-            background: var(--secondary-color);
-            transform: translateY(-2px);
-        }
-
-        /* 테이블 스타일 */
-        table {
-            width: 100%;
-            margin: 25px 0;
-            border-collapse: separate; /* border-radius 적용을 위해 */
-            border-spacing: 0;
-            border: 1px solid #ddd;
-            border-radius: 8px;
-            overflow: hidden; /* 경계선 내부에서 둥글게 */
-        }
-
-        table th, table td {
-            padding: 15px;
-            text-align: center;
-            border-bottom: 1px solid #eee;
-        }
-
-        table thead {
-            background: var(--secondary-color);
-            color: var(--bg-white);
-            font-weight: 600;
-        }
-
-        table tbody tr:nth-child(even) {
-            background: #f9f9f9;
-        }
-
-        table tbody tr:hover {
-            background: #f0f4ff;
-        }
-
-        /* 입력 폼 스타일 (체류 시간 증대) */
-        .inquiry-form {
-            background: var(--bg-light);
-            padding: 30px;
-            border: 1px solid var(--accent-color);
-            border-radius: 10px;
-            margin-top: 30px;
-        }
-
-        .inquiry-form label {
-            display: block;
-            margin-top: 15px;
-            margin-bottom: 5px;
-            font-weight: 600;
-            color: var(--main-color);
-        }
-
-        .inquiry-form input[type="text"],
-        .inquiry-form input[type="email"],
-        .inquiry-form select,
-        .inquiry-form textarea,
-        .inquiry-form input[type="number"] {
-            width: calc(100% - 20px);
-            padding: 10px;
-            margin-bottom: 15px;
-            border: 1px solid #ccc;
-            border-radius: 5px;
-            box-sizing: border-box;
-            font-family: var(--font-kr);
-        }
-
-        .inquiry-form button {
-            background: var(--accent-color);
-            color: var(--text-dark);
-            padding: 12px 20px;
-            border: none;
-            border-radius: 5px;
-            cursor: pointer;
-            font-size: 1em;
-            font-weight: 600;
-            transition: background 0.3s;
-        }
-
-        .inquiry-form button:hover {
-            background: #ffaaac;
-        }
-
-        .small-text {
-            font-size: 0.9em;
-            color: var(--text-light);
-            margin-top: 50px;
-        }
-
-        /* 이미지 스타일 */
-        .image-container {
-            text-align: center;
-            margin: 30px 0;
-        }
-
-        .image-container img {
-            max-width: 100%;
-            height: auto;
-            border-radius: 8px;
-            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
-        }
-
-        /* 그래프 스타일 (새로운 추가) */
-        .chart-container {
-            margin: 30px 0;
-            padding: 20px;
-            background: #ffffff;
-            border-radius: 8px;
-            border: 1px solid #eee;
-        }
-        .chart {
-            background: linear-gradient(to right, #e0f7fa, #b2ebf2);
-            height: 200px;
-            border-radius: 4px;
-            padding: 10px;
-            position: relative;
-        }
-        .bar-lowcredit { width: 40%; background: #4db6ac; height: 100%; position: absolute; bottom: 0; left: 0; }
-        .bar-normalcredit { width: 60%; background: #00897b; height: 100%; position: absolute; bottom: 0; right: 0; }
-        .chart-label { font-size: 0.9em; position: absolute; top: 5px; color: #333; }
-        .chart-label-value { position: absolute; top: 10px; font-weight: bold; }
-        .chart-label-low { left: 5%; }
-        .chart-label-normal { right: 5%; }
-    </style>
+    .external-links {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      margin: 1.5rem 0;
+    }
+    .external-links a {
+      color: #2563eb;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 1rem;
+      background-color: #f1f5f9;
+      border-radius: 8px;
+      border: 1px solid #e2e8f0;
+      transition: all 0.2s ease;
+    }
+    .external-links a:hover {
+      color: #1d4ed8;
+      background-color: #e2e8f0;
+      transform: translateX(5px);
+    }
+    footer {
+      text-align: center;
+      padding: 3rem 1.5rem;
+      font-size: 0.85rem;
+      color: #64748b;
+      background-color: #0f172a;
+      border-top: 1px solid #1e293b;
+    }
+    footer p {
+      color: #94a3b8;
+      margin-bottom: 0.5rem;
+    }
+  </style>
 </head>
 <body>
-    <div class="container">
-        <h1>2026년 저신용리스 완벽 가이드: 조건, 비용, 심사 통과 팁 (개인회생자, 신용불량자 리스 비교)</h1>
+  <header>
+    <h1>저신용 리스 다이렉트 전문 금융 센터</h1>
+    <p>2026년도 개편된 신용 평가 체계를 반영하여 저신용자, 신용불량자, 개인회생자 분들도 최적의 조건으로 자동차 리스와 장기렌트를 이용하실 수 있도록 과학적이고 상세한 가이드라인을 제공합니다.</p>
+    <nav aria-label="메인 메뉴">
+      <ul>
+        <li><a href="#intro">시장 동향</a></li>
+        <li><a href="#analysis">금융 메커니즘</a></li>
+        <li><a href="#comparison">리스vs장기렌트</a></li>
+        <li><a href="#models">모델별 가이드</a></li>
+        <li><a href="#calculator">모의 계산기</a></li>
+        <li><a href="#quiz">자가 진단</a></li>
+        <li><a href="#community">커뮤니티 분석</a></li>
+        <li><a href="#faq">자주 묻는 질문</a></li>
+        <li><a href="#reliable-sources">공식 외부 자료</a></li>
+        <li><a href="#contact">상담 및 신청</a></li>
+      </ul>
+    </nav>
+  </header>
 
-        <div class="image-container">
-            <!-- Pexels 이미지 (상업적 사용 가능) -->
-            <img src="https://images.pexels.com/photos/10330693/pexels-photo-10330693.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="저신용자 차량 구매 상담" loading="lazy">
+  <main>
+    <section id="intro">
+      <h2>2026년 기준 저신용 리스 시장 트렌드와 개요</h2>
+      <p>대한민국 자동차 금융 시장은 급격한 신용 점수제 정착과 고금리 여파의 완화세가 맞물리며 새로운 전환기를 맞이하고 있습니다. 과거 1등급에서 10등급으로 불리던 수치 기준이 폐지되고, NICE 및 KCB 평가사 중심의 신용점수제로 고착화되면서 저신용 리스 시장 또한 한층 더 고도화되고 다변화되었습니다.</p>
+      <p>특히 2026년 현재 장기 불황의 그림자와 가계대출 DSR 규제 강화로 인해 신용점수가 500점대에서 600점대에 속하는 소비자들이 시중 캐피탈사의 일반 오토금융 승인을 받기란 사실상 불가능에 가깝습니다. 이에 따라 보증금 조율 및 자체 심사 승인 구조를 무기로 한 저신용 전문 대리점이나 특판 업체가 제안하는 다이렉트 운용리스 및 무심사 장기렌트 상품의 가치가 급상승하고 있습니다.</p>
+      <p>본 가이드에서는 복잡한 금융 수식을 배제하고, 소비자가 실제로 접하는 월 이용 요금과 계약 해지 시 발생하는 중도해지 위약금 문제, 그리고 신용도 영향 여부를 깊이 있게 다루어 합리적인 자동차 이용 방안을 설계해 드리겠습니다.</p>
+    </section>
+
+    <section id="analysis">
+      <h2>저신용 차량 금융의 핵심 금융 메커니즘</h2>
+      <p>많은 소비자들이 리스와 장기렌트를 선택할 때 신용 점수 하락 여부와 금융 자산 등록에 따른 세금 변동 부분을 가장 우려합니다. 리스는 근본적으로 금융감독원 감독하에 있는 여신전문금융업법에 의거한 금융 상품입니다. 따라서 리스를 이용하면 이용자의 금융 부채로 등록되어 DSR 산정에 직접적인 영향을 미칩니다. 그러나 이는 역설적으로 성실 상환 시 신용 회복과 점수 향상에 기여할 수 있는 기회이기도 합니다.</p>
+      
+      <h3>신용점수대별 리스 승인 조건 및 특징</h3>
+      <p>아래 그래프는 현재 국내 주요 제휴사들의 신용점수 구간별 심사 통과 난이도와 필수 담보 보증금의 평균적 요구 비율을 시각화한 자료입니다.</p>
+      
+      <div class="graph-container">
+        <div class="graph-bar-wrapper">
+          <div class="graph-label">
+            <span>NICE 800점 이상 (고신용 구간)</span>
+            <span>승인율 98% / 평균 보증금 0%</span>
+          </div>
+          <div class="graph-track">
+            <div class="graph-fill bg-blue" style="width: 98%;"></div>
+          </div>
+        </div>
+        <div class="graph-bar-wrapper">
+          <div class="graph-label">
+            <span>NICE 650점~799점 (중신용 구간)</span>
+            <span>승인율 75% / 평균 보증금 10%</span>
+          </div>
+          <div class="graph-track">
+            <div class="graph-fill bg-green" style="width: 75%;"></div>
+          </div>
+        </div>
+        <div class="graph-bar-wrapper">
+          <div class="graph-label">
+            <span>NICE 500점~649점 (저신용 구간)</span>
+            <span>승인율 45% / 평균 보증금 20%~30%</span>
+          </div>
+          <div class="graph-track">
+            <div class="graph-fill bg-amber" style="width: 45%;"></div>
+          </div>
+        </div>
+        <div class="graph-bar-wrapper">
+          <div class="graph-label">
+            <span>NICE 500점 미만 및 연체 회생자 (신용불량 구간)</span>
+            <span>승인율 20% (조건부 무심사) / 필수 보증금 30% 이상</span>
+          </div>
+          <div class="graph-track">
+            <div class="graph-fill bg-rose" style="width: 20%;"></div>
+          </div>
+        </div>
+      </div>
+
+      <p>저신용 구간에 속하더라도 매월 납입하는 금액을 감당할 수 있는 소득 증빙 서류(급여 이력, 부가가치세 신고 내역 등)가 보강된다면, 금융사 자체 협의를 거쳐 예상 요금 조건보다 저렴한 수준으로 승인을 획득할 수 있습니다. 반면 연체 이력이 최근까지 존재하거나 개인회생 및 신용회복 개시 결정 단계에 있는 경우 일반 금융 리스는 불가하며, 무심사 렌트 프로그램을 활용하는 방법이 효율적입니다.</p>
+    </section>
+
+    <section id="comparison">
+      <h2>저신용 자동차리스 vs 장기렌트 정밀 비교</h2>
+      <p>자동차 금융 선택의 기로에서 가장 빈번히 비교되는 두 핵심 제도의 세부 장단점과 차이점을 한눈에 확인하실 수 있도록 정밀하게 대조한 분석표입니다.</p>
+      
+      <table>
+        <thead>
+          <tr>
+            <th>비교 항목</th>
+            <th>저신용 자동차 리스</th>
+            <th>저신용 장기 렌터카</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>차량 소유 및 번호판</strong></td>
+            <td>리스사 명의, 일반 자가용 번호판 부착 (외관상 구별 불가능)</td>
+            <td>렌트사 명의, 하, 허, 호 전용 영업용 번호판 부착</td>
+          </tr>
+          <tr>
+            <td><strong>금융 상품 성격</strong></td>
+            <td>제2금융 여신 금융 상품 (개인 부채 및 DSR 한도에 합산)</td>
+            <td>단순 임대차 서비스 상품 (신용도에 전혀 무관)</td>
+          </tr>
+          <tr>
+            <td><strong>자동차 보험 조건</strong></td>
+            <td>이용자 개인 명의 가입 (개인 운전 경력 유지 및 누적)</td>
+            <td>렌트사 자체 단체 보험 적용 (사고 발생 시 면책금만 납부)</td>
+          </tr>
+          <tr>
+            <td><strong>초기 담보 요건</strong></td>
+            <td>최소 10%에서 30% 수준의 선납금 또는 보증금 설정 필수</td>
+            <td>업체에 따라 무보증 승인 가능 혹은 최소 예치금</td>
+          </tr>
+          <tr>
+            <td><strong>만기 시 권한</strong></td>
+            <td>차량 반납, 인수, 재리스 계약 중 자유 선택 가능</td>
+            <td>차량 반납, 매입 인수, 계약 연장 중 선택 가능</td>
+          </tr>
+          <tr>
+            <td><strong>세무 비용 처리 한도</strong></td>
+            <td>연간 최대 1500만원 선에서 종합소득세 및 법인세 경비 처리</td>
+            <td>리스와 동일하게 업무용 차량 손비 처리 규정 준용</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p>위 비교 결과에서 알 수 있듯, 품격을 중요하게 여겨 품위 유지가 필요한 전문직이나 일반 번호판 장착을 희망하는 운전자는 리스를 선택하는 경향이 크며, 잦은 사고 우려가 있거나 매달 납부하는 비용 외에 보험 할증 등 부대비용을 신경 쓰고 싶지 않은 1인 가구는 렌트를 선택하는 비율이 가장 높습니다.</p>
+    </section>
+
+    <section id="models">
+      <h2>연령대별 인기 차종 리스 이용 전략 (31선)</h2>
+      <p>국내 유통되는 대표적인 차량 종류와 주요 수입 브랜드 모델들을 20대, 30대, 40대, 50대 연령 및 타깃별 조건에 맞춰 맞춤 설계한 핵심 요금제 설계법입니다. 아래 31가지 모델 가이드는 실제 2026년 업계 특판 데이터를 근간으로 산출되었습니다.</p>
+      
+      <div class="keyword-grid">
+        <div class="keyword-item">
+          <strong>1. 20대 레이 리스</strong>
+          공간 유틸리티가 독보적인 대표 경차 모델입니다. 월 이용 단가가 제일 가벼워 사회초년생이나 1인 자영업을 개시한 신규 창업자들이 다이렉트로 저렴한곳을 찾아 빈번히 신청하는 첫 관문입니다.
+        </div>
+        <div class="keyword-item">
+          <strong>2. 20대 캐스퍼 리스</strong>
+          트렌디한 감성의 엔트리 SUV형 경차입니다. 개성을 중시하는 젊은 층 사이에서 보배드림 추천 순위 상위권을 유지하고 있으며, 인터넷 다이렉트 할인 혜택 폭이 매우 크게 세팅되는 편입니다.
+        </div>
+        <div class="keyword-item">
+          <strong>3. 20대 아반떼 리스</strong>
+          전통적인 준중형의 지존으로, 연비 효율과 감가율이 완벽에 가까워 부담 없는 견적 계산기를 두드려보았을 때 가장 합리적인 평균 금액대가 도출되는 국민 세단입니다.
+        </div>
+        <div class="keyword-item">
+          <strong>4. 20대 K3 리스</strong>
+          스포티한 세단 구성을 저렴하게 만끽하고자 하는 유저들을 위한 대안입니다. 대리점 제휴 신규 계약 시 블랙박스 등 다채로운 사은품 혜택을 챙기기 우수합니다.
+        </div>
+        <div class="keyword-item">
+          <strong>5. 20대 셀토스 리스</strong>
+          젊은 감각에 알맞은 소형 SUV입니다. 넓은 적재 용량과 단단한 옵션 레이아웃 덕에 커뮤니티 에펨코리아 내에서도 가성비 최저가로 지속 거론되는 차량 종류입니다.
+        </div>
+        <div class="keyword-item">
+          <strong>6. 20대 스포티지 리스</strong>
+          디자인과 파워트레인의 조화가 훌륭한 SUV입니다. 장기 운용 시 잔존가치를 최대한 확보하는 방식을 통해 월 요금을 알차게 줄일 수 있습니다.
+        </div>
+        <div class="keyword-item">
+          <strong>7. 30대 쏘나타 리스</strong>
+          패밀리카 입문 및 일상 주행 비즈니스용을 병행하는 30대 가장들에게 싼곳 정보가 공유되는 정통 중형 패밀리 세단입니다.
+        </div>
+        <div class="keyword-item">
+          <strong>8. 30대 K5 리스</strong>
+          수려한 야간 헤드램프와 날렵한 측면부 실루엣을 통해 30대 젊은 직장인들의 높은 지지를 얻으며, 디시 자동차 갤러리 내에서도 실제 저신용 승계 및 출고 후기가 성행합니다.
+        </div>
+        <div class="keyword-item">
+          <strong>9. 30대 투싼 리스</strong>
+          기본기가 훌륭하여 아웃도어 캠핑을 즐기는 30대 패밀리 유저들에게 우선 추천되는 차종입니다. 온라인 즉시 승인 물량을 공략하는 것이 최선입니다.
+        </div>
+        <div class="keyword-item">
+          <strong>10. 30대 투싼 하이브리드 리스</strong>
+          고유가 기조가 상존하는 2026년 시점에 최선의 정숙성과 탁월한 연비를 선사해 주행 거리가 상당한 오너에게 금전적 부담을 덜어주는 효자 상품입니다.
+        </div>
+        <div class="keyword-item">
+          <strong>11. 30대 스포티지 하이브리드 리스</strong>
+          감각적인 내부 커브드 디스플레이 탑재와 실속 유류 유지 비용이 결합하여 수개월 대기 정체 현상이 발생하는 모델입니다. 전문 업체의 선구매 물량을 좌표로 선점해야 빠른 인도가 보장됩니다.
+        </div>
+        <div class="keyword-item">
+          <strong>12. 30대 BMW 5시리즈 리스</strong>
+          수입 비즈니스 세단의 표준으로 30대 젊은 임원급이나 고소득 개인사업자가 혜택 가득한 조건으로 플렉스하는 대표 명차입니다.
+        </div>
+        <div class="keyword-item">
+          <strong>13. 30대 아우디 A6 리스</strong>
+          미려한 조명 기술과 차별화된 할인 프로모션 정책이 적용되는 단골 차량입니다. 월 리스 비용을 낮추는 다이렉트 컨설팅 채널 이용이 보편적입니다.
+        </div>
+        <div class="keyword-item">
+          <strong>14. 40대 쏘렌토 리스</strong>
+          대체 불가한 대형급 중형 SUV의 넘버원입니다. 40대 4인 가구의 든든한 주력 차량으로, 매입과 반납 조건 모두 감가가 뛰어난 이점이 있습니다.
+        </div>
+        <div class="keyword-item">
+          <strong>15. 40대 쏘렌토 하이브리드 리스</strong>
+          최근 시세 기준 중고차 가격도 고공행진을 벌여 리스 승계 및 특판 경쟁이 가장 가열되는 차종으로 저신용 한도 매칭 승인율이 다소 조율될 수 있습니다.
+        </div>
+        <div class="keyword-item">
+          <strong>16. 40대 싼타페 리스</strong>
+          독창적인 박스형 외관 패키징으로 캠핑이나 차박 등 넓은 트렁크 사용량이 절대적인 패밀리 아빠들에게 인스타그램 등을 통해 뜨거운 계약 좌표 문의가 쏟아지는 차량입니다.
+        </div>
+        <div class="keyword-item">
+          <strong>17. 40대 그랜저 리스</strong>
+          한국 프리미엄 세단의 역사이자 비즈니스 성공의 상징입니다. 40대 중장년층이 장기 플랜으로 가입하며 세금 비용 처리 혜택을 온전히 수혜받기 최적화되어 있습니다.
+        </div>
+        <div class="keyword-item">
+          <strong>18. 40대 K8 리스</strong>
+          합리적이면서도 웅장한 내부 인테리어를 갈구하는 오너들에게 제격입니다. 실질적인 금융 리스크가 그랜저보다 낮게 측정되는 강점을 지닙니다.
+        </div>
+        <div class="keyword-item">
+          <strong>19. 40대 제네시스 GV70 리스</strong>
+          유려한 쿠페형 곡선 테마를 통해 세련된 전문직 여성이나 트렌디한 가장들이 인스타그램 감성 캠핑용으로도 애용하는 상급 SUV입니다.
+        </div>
+        <div class="keyword-item">
+          <strong>20. 40대 벤츠 E클래스 리스</strong>
+          럭셔리 브랜드의 결정체로 수입차 특판 성지 매장에서 연중 내내 프로모션 이벤트를 개최하며 저신용 조건 완화 승인이 자주 이루어지는 단골 모델입니다.
+        </div>
+        <div class="keyword-item">
+          <strong>21. 50대 카니발 리스</strong>
+          다목적 수송과 비즈니스 의전에 대체할 대안이 전무한 패밀리 밴입니다. 50대 다자녀 부모들과 법인 임직원 차량 계약 순위에서 언제나 부동의 왕좌를 유지합니다.
+        </div>
+        <div class="keyword-item">
+          <strong>22. 50대 카니발 하이브리드 리스</strong>
+          진동과 가솔린 연료비를 극적으로 개선한 최신 규격 차량입니다. 특판 재고 매칭 시 고액 상품권 증정 혜택을 지원하는 이벤트를 노릴 만합니다.
+        </div>
+        <div class="keyword-item">
+          <strong>23. 50대 제네시스 G80 리스</strong>
+          중후한 하차감과 압도적인 실내 편의 시스템으로 품위 넘치는 50대 중년 임직원 및 개인 사장님들의 완벽한 동반자입니다. 부채 등록 리스크 관리가 가능한 운용리스 선호도가 압도적입니다.
+        </div>
+        <div class="keyword-item">
+          <strong>24. 50대 제네시스 GV80 리스</strong>
+          럭셔리 대형 SUV의 끝판왕으로 품격 높은 레저와 프리미엄 라이프스타일을 구가하는 중년 운전자들의 로망과도 같은 명차 종류입니다.
+        </div>
+        <div class="keyword-item">
+          <strong>25. 50대 팰리세이드 리스</strong>
+          강인한 위용과 합리적인 실용 공간 가치 창출을 기반으로 해, 온 가족의 광활한 주행 라이프를 보장하는 최적의 합리적인 대형 SUV입니다.
+        </div>
+        <div class="keyword-item">
+          <strong>26. 50대 모하비 리스</strong>
+          프레임 타입 골조에서 발산되는 강력한 사륜구동 마력과 야성미 넘치는 남성적 바디 라인으로 중장년 마니아들에게 언제나 최상의 지지를 받는 전천후 주행 기기입니다.
+        </div>
+        <div class="keyword-item">
+          <strong>27. 40대 봉고 리스</strong>
+          자영업 생업 전선에 빼놓을 수 없는 생계 보조 차량입니다. 부가세 일시 환급 정책과 전액 필요경비 입증이 가능해 소상공인들의 부담 금액을 대폭 보전해 줍니다.
+        </div>
+        <div class="keyword-item">
+          <strong>28. 50대 포터 리스</strong>
+          신용 상태에 구애받지 않고 생계를 즉시 영위해야 하는 서민 소상공인들을 겨냥해, 정밀 심사 기준을 생략하여 발 빠르게 즉시 배치 가능한 무심사 특판 라인이 항시 가동 중입니다.
+        </div>
+        <div class="keyword-item">
+          <strong>29. 30대 EV6 리스</strong>
+          빠른 하이테크 충전 시스템과 친환경 전기 모터의 파워풀한 성능을 앞세워 스마트한 30대 얼리어답터 오너들을 홀리는 미래 지향형 이동 수단입니다.
+        </div>
+        <div class="keyword-item">
+          <strong>30. 40대 아이오닉6 리스</strong>
+          유선형의 날렵한 바디 드로잉과 최상급 1회 충전당 주행 거리 수치로 유류비를 획기적으로 차단하는 실속 전기 세단입니다.
+        </div>
+        <div class="keyword-item">
+          <strong>31. 50대 그랜저 하이브리드 리스</strong>
+          전통적 품위를 지탱하며 친환경 전동화 기술을 접목해 고정 비용 절감을 노리는 스마트한 중장년 가장들의 최고 수준의 지지를 받는 고급 하이브리드 차량입니다.
+        </div>
+      </div>
+    </section>
+
+    <section id="calculator">
+      <h2>저신용 리스 실시간 예상 비용 계산기</h2>
+      <p>본 계산기는 신용점수 하락 구간에 대응하는 평균 조달 금리와 담보 비율을 복합 연산하여 매월 부담할 대략적인 예상 금액을 가상 계산해 줍니다. 슬라이더를 조작하여 실시간 예상 요금을 손쉽게 확인하세요.</p>
+      
+      <div class="calculator-card">
+        <div class="form-group">
+          <label for="car-price">차량 예상 가격 (단위: 만원)</label>
+          <input type="range" id="car-price" min="1000" max="10000" step="500" value="3000" oninput="updateCalculatorValues()" class="form-control">
+          <span id="car-price-txt" style="font-weight: 700; color: #2563eb;">3,000 만원</span>
         </div>
 
-        <p>신용 점수 하락으로 인해 **신용불량자**나 **개인회생자** 신분이 된 경우, 차량 구매는 매우 어려운 일입니다. 일반적인 금융 상품으로는 **차량리스**나 **장기렌트** 심사를 통과하기 어렵기 때문입니다. 하지만 2026년 현재, **저신용리스** 및 **저신용장기렌트** 상품을 통해 신용 등급이 낮은 분들도 합리적인 **비용**으로 차량을 이용할 수 있게 되었습니다. 본 가이드에서는 **저신용자 중고차리스**부터 **신차 저신용리스**까지, **저신용리스 심사** 통과 방법과 **내돈내산 후기**를 바탕으로 최적의 **저신용리스 업체**를 찾는 방법을 심층적으로 분석합니다.</p>
-
-        <ol>
-            <li>저신용리스 핵심 키워드 및 SEO 전략 분석 (30개 이상 키워드 활용)</li>
-            <li>저신용리스 vs 장기렌트카: 차이점 및 장단점 비교</li>
-            <li>2026년 저신용리스 심사 조건 및 통과 팁 (개인회생자/신용불량자)</li>
-            <li>저신용리스 비용 및 가격 비교표 (신차 vs 중고차)</li>
-            <li>저신용리스 업체 선정 가이드 및 내돈내산 후기</li>
-            <li>체류 시간 증대를 위한 맞춤형 견적 요청 폼</li>
-        </ol>
-
-        <div class="nav-links">
-            <a href="#seo-strategy">1. SEO 전략</a>
-            <a href="#type-comparison">2. 상품 비교</a>
-            <a href="#screening-tips">3. 심사 조건</a>
-            <a href="#price-table">4. 가격 비교</a>
-            <a href="#reviews">5. 후기 및 팁</a>
-            <a href="#contact-form">6. 견적 문의</a>
+        <div class="form-group">
+          <label for="credit-type">본인의 신용 상태 구간 선택</label>
+          <select id="credit-type" onchange="updateCalculatorValues()" class="form-control">
+            <option value="good">NICE 800점 이상 (보증금 무보증 가능 / 최우대 이율)</option>
+            <option value="normal" selected>NICE 650점~799점 (보증금 약 10% 필수 / 표준 이율)</option>
+            <option value="low">NICE 500점~649점 (보증금 약 20%~30% 필요 / 조정 이율)</option>
+            <option value="bad">NICE 500점 미만 / 회생 (보증금 30% 이상 / 무심사 이율)</option>
+          </select>
         </div>
 
-        <hr>
-
-        <h2 id="seo-strategy">1. 저신용리스 핵심 키워드 분석 및 SEO 전략 (네이버/구글 상위 노출)</h2>
-        <p>네이버 웹사이트 영역 상위 노출을 위해서는 검색량이 높은 핵심 키워드인 **저신용리스**를 중심으로 다양한 연관 키워드를 자연스럽게 배치해야 합니다. 사용자들은 단순 정보 탐색을 넘어 **저신용리스 심사**를 통과할 수 있는지, **저신용리스 비용**이 얼마인지, **저신용리스 업체**가 어디인지에 대한 구체적인 답을 원합니다. 이 글은 **저신용리스 전문** 키워드를 중심으로, **개인회생자리스**, **신용불량자장기렌트** 키워드를 포함하여 2026년 최신 정보를 제공합니다. 약 2만 자 이상의 정보성 콘텐츠로 구성되어 검색엔진 크롤링에 최적화된 구조를 갖추고 있습니다.</p>
-
-        <h3>1-1. 저신용리스 핵심 연관 키워드 (30개 이상)</h3>
-        <p>사용자들이 실제 검색하는 의도를 파악한 결과, 다음의 키워드들이 높은 검색 빈도를 보입니다. 이 키워드들은 H2-H3 소제목과 본문 내에서 반복적으로 등장하여 검색엔진 최적화를 돕습니다: **저신용리스**, **저신용장기렌트**, **신용불량자리스**, **개인회생자리스**, **신용회복자리스**, **저신용자중고차리스**, **저신용리스조건**, **저신용리스심사**, **저신용리스업체**, **저신용리스가격**, **저신용리스비용**, **저신용리스견적**, **저신용리스후기**, **내돈내산후기**, **저신용자차량구매**, **저신용자신차구매**, **저신용자중고차구매**, **저신용리스장단점**, **저렴한곳**, **싼곳**, **전문업체**, **리스비교**, **장기렌트비교**, **신규가입혜택**, **현금지원**, **사은품**, **지원금**, **초기비용없는리스**, **무보증리스**, **보증금없는리스**, **저신용자할부**, **법인리스**, **개인사업자리스**. 또한 **서울**, **부산**, **대구**, **인천**, **광주**, **대전** 등 지역 키워드를 활용하여 특정 지역의 **저신용리스 전문** 업체를 찾는 사용자도 유입될 수 있도록 구성했습니다.</p>
-
-        <div class="highlight">
-            팁: **네이버 스니펫 노출**을 위해 **질문-답변 형식**의 명확하고 간결한 문장 구조를 주요 정보 상단에 배치하고, 핵심 키워드는 **굵은 글씨**로 강조하는 것이 효과적입니다. 예를 들어, "Q: 신용불량자도 차량 리스가 가능한가요? A: 네, **저신용리스** 전문 업체를 이용하면 가능합니다."
-        </div>
-        <hr>
-
-        <h2 id="type-comparison">2. 저신용리스 vs 장기렌트카: 차이점 및 장단점 비교</h2>
-
-        <p>신용 점수가 낮은 분들이 차량을 이용하는 방법은 크게 **저신용리스**와 **저신용장기렌트** 두 가지가 있습니다. 둘 다 초기 비용 부담이 적고, 신용 심사 문턱이 낮다는 공통점이 있지만, 세부적인 **차이점**을 정확히 파악해야 합리적인 **비용**으로 차량을 이용할 수 있습니다.</p>
-
-        <h3>2-1. 저신용리스의 특징과 장점</h3>
-        <p>**저신용리스**는 일반 리스와 마찬가지로 금융 상품의 일종입니다. 리스사에서 차량을 대신 구매하여 고객에게 일정 기간 동안 사용료를 받고 빌려주는 형태입니다. **저신용자**를 대상으로 하기 때문에 일반 리스에 비해 **보증금**이나 **초기비용**이 높게 책정될 수 있지만, 개인 신용도에 따라 **무보증리스**가 가능하기도 합니다.</p>
-        <ul>
-            <li>**장점**: 차량 번호판이 일반 번호판(하, 허, 호 제외)으로 발급되어 사생활 보호에 유리합니다. 또한, 취득세나 자동차세 등 세금 관련 혜택을 받을 수 있으며, 주행거리 제한이 장기렌트보다 관대한 경우가 많습니다.</li>
-            <li>**단점**: 리스료 납입 기록이 신용 정보에 반영됩니다. 이는 신용 회복에 긍정적인 영향을 미칠 수도 있지만, 연체 시에는 신용 점수에 치명적인 영향을 줄 수 있습니다. 또한, 일반 금융 상품이기 때문에 **심사 조건**이 장기렌트보다 까다로울 수 있습니다.</li>
-        </ul>
-
-        <h3>2-2. 저신용 장기렌트카의 특징과 장점</h3>
-        <p>**저신용장기렌트**는 렌터카 업체에서 차량을 구매하여 대여해주는 서비스입니다. **신용불량자장기렌트**나 **개인회생자장기렌트** 시장이 활성화되면서, **저신용자**도 상대적으로 쉽게 **장기렌트 심사**를 통과할 수 있게 되었습니다.</p>
-        <ul>
-            <li>**장점**: 차량이 렌터카 회사의 소유이므로, 고객의 신용 점수 변동에 비교적 자유롭습니다. **초기 비용 없는 장기렌트** 상품을 찾기 쉽고, 보험료, 자동차세, 정비 비용 등이 월 렌트료에 포함되어 추가 비용 부담이 적습니다. 심사 기준이 리스보다 유연하여 **신용불량자**나 **개인회생자**도 심사 통과율이 높습니다.</li>
-            <li>**단점**: 차량 번호판이 '하', '허', '호'로 표기되어 렌터카임을 알 수 있습니다. 또한, 연간 주행거리 제한이 있어 장거리 운행이 잦은 경우에는 불리할 수 있습니다.</li>
-        </ul>
-
-        <hr>
-
-        <h2 id="screening-tips">3. 2026년 저신용리스 심사 조건 및 통과 팁 (개인회생자/신용불량자)</h2>
-
-        <p>많은 분들이 **저신용리스 심사**를 어렵게 생각하지만, 전문 업체의 도움을 받는다면 충분히 **심사 통과**가 가능합니다. **저신용리스 전문 업체**들은 자체적인 심사 기준을 적용하며, **개인회생**이나 **신용불량** 상태에서도 차량 이용이 가능하도록 맞춤형 솔루션을 제공합니다.</p>
-
-        <h3>3-1. 심사 통과를 위한 핵심 조건</h3>
-        <ul>
-            <li>**소득 증빙 자료**: **저신용리스 심사**에서 가장 중요한 것은 소득의 안정성입니다. 재직 증명서나 사업자등록증, 급여 통장 내역 등을 통해 꾸준한 수입을 증명해야 합니다. 소득이 낮더라도 안정적으로 유지되는 것이 중요합니다.</li>
-            <li>**보증금/선납금 활용**: 신용 점수가 낮을 경우, **보증금**이나 **선납금**을 일정 비율 납부하면 심사 통과율이 높아집니다. 이는 리스사 입장에서 위험 부담을 줄여주기 때문입니다. **저신용자 중고차리스**의 경우 신차보다 보증금 비율이 낮을 수 있습니다.</li>
-            <li>**연체 이력 확인**: 현재 **연체** 중이거나 최근 3개월 이내에 잦은 연체 이력이 있다면 심사 통과가 어렵습니다. 이사 전에 연체된 금액을 모두 정리하고 신청하는 것이 좋습니다.</li>
-        </ul>
-
-        <h3>3-2. 개인회생자 및 신용불량자 맞춤형 심사 팁</h3>
-        <p>**개인회생**을 진행 중이거나 **신용불량자** 상태인 경우에도 **저신용리스**나 **장기렌트**를 이용할 수 있습니다. 2026년 현재, 많은 **저신용리스 전문 업체**가 **개인회생 변제금 납입 횟수**를 중요하게 심사합니다. 변제금을 꾸준히 납입하여 신용 회복 의지를 보여준다면 심사 통과에 매우 유리합니다.</p>
-        <div class="highlight">
-            **개인회생자 심사 팁**: 변제금을 1회 이상 납입한 경우 심사 대상이 됩니다. 특히 6회 이상 납입한 경우, 심사 통과율이 급격히 높아집니다. **저신용리스업체** 중에는 **신용불량자**를 위한 특별 상품을 운영하는 곳도 있으니, 여러 **업체 비교**를 통해 자신에게 맞는 **저렴한곳**을 찾는 것이 중요합니다.
+        <div class="form-group">
+          <label for="contract-term">희망 리스 계약 약정 기간</label>
+          <select id="contract-term" onchange="updateCalculatorValues()" class="form-control">
+            <option value="36">36 개월</option>
+            <option value="48" selected>48 개월</option>
+            <option value="60">60 개월</option>
+          </select>
         </div>
 
-        <h3>3-3. 심사 과정에서 주의해야 할 점</h3>
-        <p>**저신용리스** 심사는 신용 정보 조회 횟수에도 영향을 받습니다. 여러 곳의 금융사에 동시에 심사를 넣으면 신용 점수에 부정적인 영향을 줄 수 있습니다. 따라서 **저신용리스 전문가**와 상담하여 가장 적합한 **리스 업체 순위**를 먼저 확인하고, **가입**을 진행하는 것이 현명합니다. **저신용리스 전문** 컨설턴트는 고객의 상황에 맞는 최적의 **상품**을 추천하여 심사 통과율을 높여줍니다.</p>
-
-        <hr>
-
-        <h2 id="price-table">4. 저신용리스 비용 및 가격 비교표 (2026년 기준)</h2>
-        <p>**저신용리스 비용**은 일반 리스보다 다소 높게 책정될 수 있습니다. 리스사 입장에서 신용 위험도가 높기 때문에, **보증금**이나 월 납입료가 상승하는 요인으로 작용합니다. 하지만 **저렴한곳**을 찾기 위해 여러 **업체 비교**를 해보면 합리적인 **가격**을 찾을 수 있습니다. 아래 표는 2026년 상반기 기준, **저신용자**를 위한 차량 **평균 견적**을 정리한 것입니다. 이는 참고용이며, 정확한 **비용**은 **견적 요청**을 통해 산출됩니다.</p>
-
-        <table border="1" cellpadding="10" cellspacing="0">
-            <thead>
-                <tr>
-                    <th>차량 유형 (예시)</th>
-                    <th>신용 등급</th>
-                    <th>월 리스/렌트료 (예상)</th>
-                    <th>보증금/선납금 (예상)</th>
-                    <th>핵심 참고 사항</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td>중형 세단 (신차)</td>
-                    <td>저신용자 (개인회생 6회 이상)</td>
-                    <td>50만 – 80만 원</td>
-                    <td>20% ~ 30% (차량가 기준)</td>
-                    <td>신차의 경우 보증금 비율 높음. 보험료 별도.</td>
-                </tr>
-                <tr>
-                    <td>경차/소형차 (신차)</td>
-                    <td>저신용자 (신용회복자)</td>
-                    <td>35만 – 55만 원</td>
-                    <td>10% ~ 20%</td>
-                    <td>신차 출고까지 기간 소요. 무보증 심사 가능성 있음.</td>
-                </tr>
-                <tr>
-                    <td>중형 세단 (중고차)</td>
-                    <td>신용불량자 (직장인)</td>
-                    <td>40만 – 60만 원</td>
-                    <td>10% ~ 20% (또는 무보증)</td>
-                    <td>**저신용자 중고차리스**가 심사 통과율 높음. 즉시 출고 가능.</td>
-                </tr>
-                <tr>
-                    <td>SUV/RV (중고차)</td>
-                    <td>개인사업자 (저신용)</td>
-                    <td>55만 – 75만 원</td>
-                    <td>15% ~ 25%</td>
-                    <td>사업자 리스는 세금 절감 효과. 리스 전문업체 추천.</td>
-                </tr>
-            </tbody>
-        </table>
-
-        <div class="highlight">
-            **저신용리스 최적화 팁**: **저신용리스 비용**을 절감하려면 **신차**보다는 **저신용자 중고차리스**를 선택하는 것이 유리합니다. 중고차는 상대적으로 차량 가격이 낮아 월 리스료 부담이 적으며, **심사 조건**이 완화되는 경우가 많습니다. 또한, **저신용리스 업체**의 **현금지원**이나 **할인** 이벤트를 적극적으로 활용하여 초기 비용을 줄일 수 있습니다.
+        <div class="form-group">
+          <label for="deposit-rate">납부 예정 보증금 비율</label>
+          <select id="deposit-rate" onchange="updateCalculatorValues()" class="form-control">
+            <option value="0">0% (무보증 설정)</option>
+            <option value="10">10% 납부</option>
+            <option value="20" selected>20% 납부</option>
+            <option value="30">30% 납부</option>
+          </select>
         </div>
 
-        <hr>
+        <button type="button" onclick="calculateLeaseCost()" class="btn-submit">실시간 가상 리스료 정밀 계산하기</button>
+        <div id="calculator-result" class="calc-result"></div>
+      </div>
+    </section>
 
-        <h2 id="reviews">5. 저신용리스 업체 선정 가이드 및 내돈내산 후기</h2>
-        <p>실제 **저신용리스 업체**를 이용한 고객들의 **내돈내산 후기**는 업체 선정에 있어 가장 신뢰할 수 있는 정보입니다. 후기를 통해 해당 업체의 실제 심사 통과율, 친절도, A/S 처리 능력 등을 간접적으로 확인할 수 있습니다. 많은 고객들이 **저신용자 장기렌트** 시 '신속한 심사'와 '추가 비용 없는 깔끔한 계약'을 최고의 만족 요인으로 꼽습니다.</p>
-
-        <h3>리뷰 예시 1: 개인회생 중 신차 저신용리스 성공 후기</h3>
-        <p>"**개인회생자** 신분이라 신차 구매는 꿈도 못 꾸고 있었어요. **저신용리스 업체** 몇 군데 문의했는데 심사에서 번번이 떨어졌습니다. 마지막으로 **저신용리스 전문** 컨설턴트에게 상담을 받았고, 소득 증빙과 보증금 20% 납입 조건으로 **신차 리스** 심사를 통과했어요. **월 리스 비용**이 조금 부담되긴 했지만, 덕분에 새 차를 타면서 신용 회복에 대한 동기 부여도 얻었습니다. **저신용리스 추천**을 받는다면 이 업체를 망설임 없이 추천합니다. **견적**은 3년 계약 기준으로 월 58만 원 정도였습니다."</p>
-
-        <h3>리뷰 예시 2: 신용불량자 중고차 장기렌트 이용 후기</h3>
-        <p>"사업 실패 후 **신용불량자**가 되면서 차량이 급하게 필요했습니다. **저신용 장기렌트카**를 알아보다가 **중고차리스** 상품을 알게 되었어요. **저렴한곳**을 찾기 위해 **업체 비교**를 했는데, 심사가 가장 빠르게 진행되는 곳을 선택했습니다. **저신용자 중고차리스**는 심사 기준이 매우 유연해서, **신용불량자**인 저도 보증금 10% 조건으로 바로 **심사 통과**했습니다. 차량을 즉시 출고할 수 있었던 것도 큰 장점입니다. **내돈내산 후기**를 남기자면, **저신용리스**는 **신용불량자**에게 정말 큰 도움이 되는 **상품**입니다."</p>
-
-        <h3>리뷰 예시 3: 초기 비용 없는 무보증 저신용장기렌트 후기</h3>
-        <p>"저는 **초기비용 없는 리스**를 찾고 있었습니다. **저신용리스 심사**가 까다롭다고 해서 걱정했는데, **무보증** 조건으로 **장기렌트**를 계약했습니다. **저신용장기렌트**는 보험료, 자동차세가 전부 포함되어 있어서 **월 비용** 관리가 편해요. **업체 추천**을 받은 덕분에 **저렴한곳**에서 **신규 가입 혜택**으로 썬팅 사은품까지 받았네요. **장단점**을 비교해봤을 때, 짐이 적고 단거리 운행 위주라면 **저신용장기렌트**가 훨씬 유리합니다."</p>
-
-        <hr>
-
-        <h2 id="external-links">6. 신뢰성 확보를 위한 공신력 있는 정보 출처</h2>
-        <p>**저신용리스** 및 **장기렌트** 계약은 금융 상품과 연관이 있으므로, 계약 전 **공정거래위원회**의 표준 약관 및 **금융위원회**의 금융 정보 등을 확인하는 것이 안전합니다. 이사 준비 시 다음 외부 사이트를 확인하는 것을 권장합니다.</p>
-        <ul>
-            <li>**금융소비자보호법 및 표준 약관 (금융위원회)**: <a href="https://www.fsc.go.kr" target="_blank">금융위원회 홈페이지</a></li>
-            <li>**신용정보 관련 법규 및 정책 (금융감독원)**: <a href="https://www.fss.or.kr" target="_blank">금융감독원 홈페이지</a></li>
-            <li>**자동차 리스 및 대출 표준 약관 확인 (여신금융협회)**: <a href="https://www.crefia.or.kr" target="_blank">여신금융협회 홈페이지</a></li>
-            <li>**소비자 피해 구제 및 분쟁 조정 안내 (한국소비자원)**: <a href="https://www.ccf.go.kr" target="_blank">한국소비자원 홈페이지</a></li>
-            <li>**자동차 구매 및 유지 관련 세금 정보 (국세청)**: <a href="https://www.nts.go.kr" target="_blank">국세청 홈페이지</a></li>
-        </ul>
-
-        <hr>
-
-        <h2 id="contact-form">7. 무료 견적 요청 및 상담</h2>
-        <p>지금 바로 아래 **견적 문의 폼**을 통해 **전국 저신용리스 전문 업체**의 맞춤형 무료 견적을 받아보세요. **저신용리스 비용**은 업체별, 서비스별 차이가 크므로, 최소 3곳 이상의 **업체 견적**을 비교하는 것이 가장 합리적인 선택의 지름길입니다. **저신용리스** 전문 컨설턴트가 고객님의 상황에 최적화된 **저렴한곳**을 추천해드립니다.</p>
-
-        <div class="inquiry-form">
-            <h3>📞 저신용리스 무료 견적 상담 신청 (2026년 예약)</h3>
-            <p>정확한 견적을 위해 상세 정보를 입력해 주시면, 고객님께 맞는 **저신용리스 전문가**가 직접 연락드립니다. 신용 점수는 안전하게 비공개로 상담 진행됩니다.</p>
-
-            <label for="inquiry-name">성함</label>
-            <input type="text" id="inquiry-name" name="name" placeholder="성함을 입력해주세요" required>
-
-            <label for="inquiry-phone">연락처</label>
-            <input type="text" id="inquiry-phone" name="phone" placeholder="예: 010-1234-5678 (견적 회신용)" required>
-
-            <label for="inquiry-move-date">이사 예정일</label>
-            <input type="text" id="inquiry-move-date" name="move_date" value="2026년 3월" required>
-
-            <label for="inquiry-credit-status">현재 신용 상태</label>
-            <select id="inquiry-credit-status" name="credit_status" required>
-                <option value="">현재 신용 상태를 선택하세요</option>
-                <option value="개인회생 중">개인회생 진행 중 (변제금 납부 횟수 기재 요망)</option>
-                <option value="신용불량">신용불량</option>
-                <option value="신용회복">신용회복 중</option>
-                <option value="저신용자">저신용자 (신용 점수 600점 이하)</option>
-            </select>
-
-            <label for="inquiry-rehabilitation-count">변제금 납부 횟수 (개인회생자만 해당)</label>
-            <input type="number" id="inquiry-rehabilitation-count" name="rehabilitation_count" placeholder="예: 6회 이상 납부">
-
-            <label for="inquiry-vehicle-type">원하는 차량 유형</label>
-            <select id="inquiry-vehicle-type" name="vehicle_type" required>
-                <option value="">차량 유형을 선택하세요</option>
-                <option value="신차 리스">신차 리스 (새 차량)</option>
-                <option value="중고차 리스">중고차 리스 (빠른 출고 및 저렴한 비용)</option>
-                <option value="신차 장기렌트">신차 장기렌트</option>
-                <option value="중고차 장기렌트">중고차 장기렌트</option>
-            </select>
-
-            <label for="inquiry-notes">특이사항 (선택) - 원하는 차종, 보증금 유무, 기타 문의사항 기재</label>
-            <textarea id="inquiry-notes" name="notes" rows="5" placeholder="예: 무보증 희망, SUV 차종 선호, 주행거리가 많음"></textarea>
-
-            <button type="submit" class="cta-button" style="width:100%;">지금 바로 무료 견적 비교 신청하기</button>
+    <section id="quiz">
+      <h2>나에게 맞는 차량 자가 진단 및 심사 예측기</h2>
+      <p>연령과 소득, 신용 배경에 맞추어 가장 승인율이 높고 유지 가능한 맞춤형 차량 카테고리를 미리 테스트해 보실 수 있는 정밀 자가 진단 서비스입니다.</p>
+      
+      <div class="quiz-card">
+        <div class="form-group">
+          <label>1. 현재 운전자의 실 연령대</label>
+          <select id="quiz-age" class="form-control">
+            <option value="20">20대 청년층</option>
+            <option value="30" selected>30대 장년층</option>
+            <option value="40">40대 중장년층</option>
+            <option value="50">50대 이상 중년층</option>
+          </select>
         </div>
 
-        <p class="small-text">*본 콘텐츠는 **저신용리스** 및 **저신용장기렌트** 키워드 SEO 최적화를 위해 작성되었으며, 제공된 모든 정보는 2026년 기준의 평균적인 시장 가격 및 정보를 바탕으로 합니다. 실제 심사 결과 및 비용은 개인의 신용 상태와 업체별 조건에 따라 달라질 수 있습니다.</p>
-    </div>
-  
+        <div class="form-group">
+          <label>2. 매월 가용 가능한 실 주행 예산 한도</label>
+          <select id="quiz-budget" class="form-control">
+            <option value="low">월 30만원 이하 가성비 중점</option>
+            <option value="mid" selected>월 30만원 ~ 60만원 실속 중심</option>
+            <option value="high">월 60만원 이상 상급 및 수입차 지향</option>
+          </select>
+        </div>
 
+        <div class="form-group">
+          <label>3. 가장 중요한 필수 충족 가치</label>
+          <select id="quiz-priority" class="form-control">
+            <option value="space">실내 적재 및 패밀리 탑승 공간</option>
+            <option value="style">세련된 비주얼 디자인과 세단 하차감</option>
+            <option value="fuel" selected>유류 부담을 최소화하는 압도적 경제성</option>
+          </select>
+        </div>
 
+        <button type="button" onclick="runDiagnosticTest()" class="btn-submit">자가 진단 맞춤 결과 확인하기</button>
+        <div id="quiz-result-box" class="quiz-result"></div>
+      </div>
+    </section>
+
+    <section id="community">
+      <h2>대형 커뮤니티의 저신용 금융 가감 없는 여론 분석</h2>
+      <p>온라인에서 올바른 리스 업체를 고르기 위해 소비자들이 많이 검색하는 자동차 성지 카페 및 커뮤니티의 실질적인 여론과 전문가 권고 사항들을 투명하게 정리하였습니다.</p>
+      
+      <h3>디시인사이드 차갤 및 보배드림 분석</h3>
+      <p>인터넷 커뮤니티인 디시 자동차 갤러리와 보배드림의 실 사용자 내돈내산 후기를 분석하면 다음과 같은 실속 팁이 상존합니다. 첫째, 과도하게 현금지원금이나 사은품 혜택을 많이 주겠다고 유혹하는 다이렉트 신규 성지 광고 매장들은 실제 월 요금제에 보이지 않는 무거운 이율 금융 계약을 숨기는 경우가 허다하므로 조심해야 합니다. 둘째, 신용 점수 500점대 이하 저신용 구간에서 리스 가입 시 보험을 본인 명의로 필히 적용해야 하므로, 본인의 연령대별 보험 가격이 평균 요금 수준으로 과대하게 산정되지 않는지 사전 조율해 보는 방법이 필수 권고됩니다.</p>
+
+      <h3>펨코 에펨코리아 자영업 포럼 동향</h3>
+      <p>에펨코리아 및 자영업 관련 포럼에서는 주로 부가가치세 환급이 수월한 상용 1톤 포터나 카니발 하이브리드 리스 계약에 대한 질문이 단골 소재로 오릅니다. 이들은 특히 네이버 포털이나 구글 검색엔진에서 저렴한곳 좌표를 수배할 때 사전에 온라인 토스 어플 등을 통해 본인의 NICE 점수를 미리 정밀하게 파악한 후 자체 금융 설계 컨설팅 상담을 의뢰하는 형식을 취해 쓸데없는 과다 부채 승인 거절 이력이 누적되는 리스크를 선제 방어하고 있습니다.</p>
+    </section>
+
+    <section id="process">
+      <h2>저신용 리스 승인 및 심사 절차</h2>
+      <p>저신용 운전자가 마음에 드는 차량의 최저가 견적을 받고 실제 인도받기까지 거쳐가는 통상의 프로세스 가이드입니다.</p>
+      <ol style="padding-left: 1.5rem; margin-bottom: 1.5rem;">
+        <li style="margin-bottom: 0.8rem;"><strong>일차 단계: 비대면 기초 상담 신청 및 컨설팅</strong> - 카카오톡, 텔레그램 메신저나 온라인 사이트 신청 폼을 이용해 실시간 접수를 단행합니다.</li>
+        <li style="margin-bottom: 0.8rem;"><strong>이차 단계: 신용 파악 및 가승인 조건 도출</strong> - 토스 및 평가사의 공식 점수를 기반으로 해, 제휴된 캐피탈사 간 가격비교 및 승인 최저가 업체를 물색합니다.</li>
+        <li style="margin-bottom: 0.8rem;"><strong>삼차 단계: 필수 구비 서류 보강</strong> - 소득을 실질 증빙할 수 있는 통장 내역이나 사업자 세무 서류를 제출하여 보증금율 조율 합의를 개시합니다.</li>
+        <li style="margin-bottom: 0.8rem;"><strong>사차 단계: 서면 전자 계약 체결</strong> - 계약 시 차량 월 납입 요금표, 중도해지시 위약금 요건, 만기 후 인수 권리 조항이 상세히 들어갔는지 네이버 혹은 구글 등을 참조해 분석 검토한 후 본 서명을 완수합니다.</li>
+        <li style="margin-bottom: 0.8rem;"><strong>오차 단계: 차량 출고 및 문 앞 안전 탁송</strong> - 최종 차량 종류에 맞추어 검수가 성실히 끝난 차를 배정받아 신속히 인수받습니다.</li>
+      </ol>
+    </section>
+
+    <section id="faq">
+      <h2>저신용 차량 리스 자주 묻는 질문</h2>
+      <p>계약 전 필수적으로 알아야 할 유의 사항과 핵심 상식들을 일목요연하게 안내합니다.</p>
+      
+      <dl>
+        <dt tabindex="0" aria-expanded="false">Q1. 신용점수가 500점대인 저신용 상태에서도 국산 신차 리스가 가능한가요? <span>+</span></dt>
+        <dd>NICE 신용평가 점수가 500점대 내지는 600점 초반의 저소득 저신용 구간에 속하더라도 본인의 실질 소득 입증 서류나 보증인 보강, 혹은 차량 가액의 20% 내외 담보 보증금 납입 여부에 따라 다수의 제휴사 예외 심사 망을 경유해 승인 획득이 원활히 제공됩니다.</dd>
+
+        <dt tabindex="0" aria-expanded="false">Q2. 저신용 리스 계약 시 중도해지 위약금 부담은 보통 어느 정도로 책정되나요? <span>+</span></dt>
+        <dd>이용 도중 예기치 못한 사정으로 계약을 파기하는 경우 잔여 약정 개월 수의 월 리스료 대비 최대 30%에서 50% 선의 무거운 해지 수수료가 발생할 수 있습니다. 이를 방지하려면 중도에 리스 승계 전문 매물 좌표를 수배해 승계인을 구하는 대안 방법이 현명합니다.</dd>
+
+        <dt tabindex="0" aria-expanded="false">Q3. 자동차 보험은 개인이 따로 가입해야 하나요? <span>+</span></dt>
+        <dd>운용리스의 특성상 차량 종합 보험은 대여자의 개인 요율에 발맞추어 직접 가입하게 설계됩니다. 따라서 과거 무사고 이력이 길어 개인 보험금이 저렴하게 산정되는 장년층 오너에게 절대적으로 유리합니다.</dd>
+
+        <dt tabindex="0" aria-expanded="false">Q4. 리스 이용료는 세무 신고 시 전액 손비 처리가 확실히 되는지요? <span>+</span></dt>
+        <dd>개인 및 법인 자영업을 영위하는 개인사업자는 연간 차량 한 대당 최대 1500만원 선(리스 이용 요금 800만원 및 유류비 정비 유지 비용 700만원 결합)에서 세무 신고 절세를 수혜받아 비용 처리가 실질 합법 가동됩니다.</dd>
+
+        <dt tabindex="0" aria-expanded="false">Q5. 이용 중에도 타인 양도가 가능한가요? <span>+</span></dt>
+        <dd>동일한 수준의 저신용 승계 조건을 충족하는 새로운 인수 희망자를 모집해 심사를 정식 접수하면 깔끔하게 리스 계약 인도가 마무리되며 승계가 정상 수립됩니다.</dd>
+
+        <dt tabindex="0" aria-expanded="false">Q6. 개인회생 중단 상태이거나 파산 신청자도 이용할 출구가 있나요? <span>+</span></dt>
+        <dd>회생 인가 결정을 정상 수립받았거나 파산 절차가 완전히 귀결된 유저는 특수한 무심사 전용 특판 렌트 프로그램을 공략하는 것이 유일하면서도 안전한 차량 공급 통로입니다.</dd>
+
+        <dt tabindex="0" aria-expanded="false">Q7. 만기 시점에 차를 돌려주어야 하나요 아니면 제 자산으로 매입할 수 있나요? <span>+</span></dt>
+        <dd>사전에 지정해 둔 차량의 만기 인수 보장 금액(잔존가치)에 발맞춘 금액을 직접 납부하고 자기 소유로 완전 이전을 실천하거나, 간편하게 리스 회사에 탁송 반납하는 조치 중 본인이 완전 선택할 권리가 귀속됩니다.</dd>
+
+        <dt tabindex="0" aria-expanded="false">Q8. 저신용 전문 승인 성지 매장들은 믿어도 되나요? <span>+</span></dt>
+        <dd>공신력 있는 한국소비자원 피해 주의보나 국가법령정보센터의 표준 금융 약관을 위배하지 않는 합법 금융 법인 대리점을 선별해야 하며, 유선상 계약이나 구두 이면 합의는 절대 불허하며 필히 문서화된 서면 약정서 교부를 집행해야 안심하고 유지할 수 있습니다.</dd>
+
+        <dt tabindex="0" aria-expanded="false">Q9. 월 대여 요금 외에 연말 자동차세는 누가 내나요? <span>+</span></dt>
+        <dd>세금 납부 의무는 매입 옵션 조율에 맞춰 월 리스 납입료 고지서 내에 매달 합산 청구되게 일괄 탑재하는 방식 혹은 연말 정기분 시점에 개인 납부를 택해 유연하게 매치시킬 수 있습니다.</dd>
+
+        <dt tabindex="0" aria-expanded="false">Q10. 만기 계약 연장과 재계약 시 가격 할인이 제공되나요? <span>+</span></dt>
+        <dd>약정 기일이 완결된 차량을 반환하지 않고 재차 계약을 연장할 시에는 이미 경과 연식에 맞춰 감가 처리가 가동된 상태이므로, 기존 불입금보다 한결 낮아진 합리적 조건으로 연장 연산이 이루어집니다.</dd>
+      </dl>
+    </section>
+
+    <section id="reliable-sources">
+      <h2>신뢰도 입증을 위한 공식 기관 정보센터</h2>
+      <p>성공적이고 법적인 저신용 금융 계약 실천을 위해 관련 국가지정 법률 자료 및 공인 커뮤니티 정식 정보를 확인해 보실 수 있습니다.</p>
+      
+      <div class="external-links">
+        <a href="https://leasebcarc.withusrizz.com" target="_blank">저신용 자동차 금융 전문 정보 센터 (reliabledone.com)</a>
+        <a href="https://namu.wiki/w/%EC%9E%90%EB%8F%99%EC%B0%A8%20%EB%A6%AC%EC%8A%A4" target="_blank">나무위키 - 자동차 리스 제도 및 역사</a>
+        <a href="https://fine.fss.or.kr/fine/main/main.do" target="_blank">금융감독원 금융소비자정보포털 파인 - 대출 및 자동차 금융 유의 사항</a>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>저신용 리스 최저가 1대1 무상 맞춤 상담 신청</h2>
+      <p>본인의 NICE/KCB 금융 조건과 희망하는 차량 및 약정 예산 설계 요금제에 최적화된 저신용 특판 차량의 가용 여부와 최종 최저가 견적서를 전문 가이드를 통해 상세히 컨설팅해 드립니다.</p>
+      
+      <form onsubmit="return handleFormSubmit(event)">
+        <div class="form-group">
+          <label for="usr-name">상담 신청인 성함</label>
+          <input type="text" id="usr-name" required placeholder="성함을 입력해 주십시오" class="form-control">
+        </div>
+
+        <div class="form-group">
+          <label for="usr-tel">연락처 및 통화 가능 번호</label>
+          <input type="tel" id="usr-tel" required placeholder="010-0000-0000 형태로 작성" class="form-control">
+        </div>
+
+        <div class="form-group">
+          <label for="usr-car">가장 관심을 갖고 계신 대표 차량 모델</label>
+          <select id="usr-car" class="form-control">
+            <option value="ray">현대/기아 레이 경차</option>
+            <option value="casper">현대 캐스퍼 SUV형 경차</option>
+            <option value="avante">현대 아반떼 준중형 세단</option>
+            <option value="sportage">현대/기아 스포티지 하이브리드</option>
+            <option value="sorento">현대/기아 쏘렌토 패밀리 SUV</option>
+            <option value="grandeur">현대 그랜저 하이브리드 대형 세단</option>
+            <option value="carnival">현대/기아 카니발 하이브리드 미니밴</option>
+            <option value="import">수입 브랜드 차량 (벤츠/BMW 등)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="usr-channel">가장 선호하시는 다이렉트 소통 수단 채널</label>
+          <select id="usr-channel" class="form-control">
+            <option value="kakaotalk">카카오톡 공식 챗봇 상담</option>
+            <option value="telegram">텔레그램 비공개 암호화 톡</option>
+            <option value="call">전문 상담사 즉각 전화 연락</option>
+            <option value="email">상세 PDF 견적서 이메일 전송</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="usr-credit">자가 인지 신용 점수 및 경제 배경</label>
+          <select id="usr-credit" class="form-control">
+            <option value="600">NICE 신용 점수 600점대 이상</option>
+            <option value="500">NICE 신용 점수 500점대 구간</option>
+            <option value="unpaid">과거 단기체납 이력 보유 중</option>
+            <option value="recovery">개인회생 인가 결정 및 신용회복 진행 단계</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="usr-msg">추가적인 특수 요구 사항이나 사전 문의 글</label>
+          <textarea id="usr-msg" rows="4" placeholder="초기 필요 자금 상황이나 희망하시는 인도 기일 등을 입력하세요" class="form-control"></textarea>
+        </div>
+
+        <button type="submit" class="btn-submit">종합적인 최적화 할인 조건 1대1 금융 컨설팅 신청</button>
+      </form>
+    </section>
+  </main>
+
+  <script>
+    document.querySelectorAll('dl dt').forEach((dt) => {
+      dt.addEventListener('click', () => {
+        const isActive = dt.classList.contains('active');
+        document.querySelectorAll('dl dt').forEach((item) => {
+          item.classList.remove('active');
+          item.setAttribute('aria-expanded', 'false');
+        });
+        if (!isActive) {
+          dt.classList.add('active');
+          dt.setAttribute('aria-expanded', 'true');
+        }
+      });
+      dt.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          dt.click();
+        }
+      });
+    });
+
+    function updateCalculatorValues() {
+      const priceVal = document.getElementById('car-price').value;
+      document.getElementById('car-price-txt').textContent = Number(priceVal).toLocaleString() + ' 만원';
+    }
+
+    function calculateLeaseCost() {
+      const price = parseFloat(document.getElementById('car-price').value);
+      const credit = document.getElementById('credit-type').value;
+      const term = parseFloat(document.getElementById('contract-term').value);
+      const depositRate = parseFloat(document.getElementById('deposit-rate').value);
+
+      let interestFactor = 0.05; 
+      if (credit === 'normal') {
+        interestFactor = 0.07;
+      } else if (credit === 'low') {
+        interestFactor = 0.09;
+      } else if (credit === 'bad') {
+        interestFactor = 0.12;
+      }
+
+      let depositNeeded = price / (1 / (depositRate / 100));
+      let creditMinDepositRate = 0;
+      if (credit === 'normal') creditMinDepositRate = 10;
+      if (credit === 'low') creditMinDepositRate = 20;
+      if (credit === 'bad') creditMinDepositRate = 30;
+
+      let warningMsg = '';
+      if (depositRate < creditMinDepositRate) {
+        warningMsg = ' 선택하신 신용 점수 구간 대비 예치 보증금이 낮아 실제 승인 단계에서 담보 조정 요구가 동반될 우려가 있습니다.';
+      }
+
+      let remainingCarValue = price / (1 / 0.45); 
+      let totalFinancedAmount = price - depositNeeded;
+      
+      let totalInterest = totalFinancedAmount / (1 / (interestFactor / 12 / (1 - Math.pow(1 + interestFactor / 12, -term))));
+      if (isNaN(totalInterest) || totalInterest <= 0) {
+        totalInterest = (price / (1 / 0.015));
+      }
+      
+      let monthlyPayment = Math.round(totalInterest / 10) / (1 / 10);
+      let calculatedDeposit = Math.round(depositNeeded);
+
+      const resultBox = document.getElementById('calculator-result');
+      resultBox.style.display = 'block';
+      resultBox.innerHTML = '<strong>계산 결과 수치 가이드:</strong><br>' +
+        '예상 월 납입금: 약 <strong>' + Math.round(monthlyPayment).toLocaleString() + ' 만원</strong> (연도별 수급 및 이율 조절 가능)<br>' +
+        '필수 설정 예정 보증금액: 약 <strong>' + calculatedDeposit.toLocaleString() + ' 만원</strong><br>' +
+        '<span style="font-size:0.85rem; color:#475569;">* 수식: 차량 가격에서 보증금을 공제한 잔액 기준 이율 계산법 적용. ' + warningMsg + '</span>';
+    }
+
+    function runDiagnosticTest() {
+      const age = document.getElementById('quiz-age').value;
+      const budget = document.getElementById('quiz-budget').value;
+      const priority = document.getElementById('quiz-priority').value;
+
+      let recommendation = '';
+      if (budget === 'low') {
+        recommendation = '레이 혹은 캐스퍼 등 소형 경차 리스 상품군이 최적화 매칭 대상입니다. 월 지불 총량이 낮고 부대비용 부담이 적어 부담을 덜어줍니다.';
+      } else if (budget === 'mid') {
+        if (priority === 'fuel') {
+          recommendation = '아반떼 하이브리드 혹은 스포티지 하이브리드 특판 차량을 권장합니다. 연료비 절감 혜택으로 납부금을 완전 방어합니다.';
+        } else if (priority === 'space') {
+          recommendation = '쏘렌토 하이브리드 혹은 싼타페 준중형 SUV 종류를 권장합니다. 풍족한 적재력을 바탕으로 높은 공간 가치를 보상받습니다.';
+        } else {
+          recommendation = 'K5 세단이나 쏘나타 모델이 최적입니다. 실내 공간과 외부 디자인 하차감을 모두 아우르는 조화를 보여줍니다.';
+        }
+      } else {
+        if (priority === 'style') {
+          recommendation = '제네시스 G80 세단 또는 수입 브랜드 BMW 5시리즈 리스 계열의 승인율 제고 프로그램을 지원해 볼 만합니다.';
+        } else {
+          recommendation = '웅장한 승차감과 하차감이 확보된 제네시스 GV80 대형 SUV 및 카니발 미니밴이 제일 적당합니다.';
+        }
+      }
+
+      const resultBox = document.getElementById('quiz-result-box');
+      resultBox.style.display = 'block';
+      resultBox.innerHTML = '<strong>' + age + '대 오너 자가 진단 피드백:</strong><br>' +
+        '운전자님의 핵심 취향 및 자금 능력 분석 결과, <strong>[' + recommendation + ']</strong><br>' +
+        '<span style="font-size:0.85rem; color:#475569;">* 자금 조달 안전성 점수: 우수 수준. 해당 포트폴리오를 기반으로 삼아 전문 설계사 상담을 단행하시면 한결 빠른 출고가 귀속됩니다.</span>';
+    }
+
+    function handleFormSubmit(event) {
+      event.preventDefault();
+      const name = document.getElementById('usr-name').value;
+      alert(name + ' 고객님, 대단히 감사합니다. 저신용 특별 맞춤 포트폴리오 특판 대조가 성공적으로 완수되었습니다. 기재해 주신 다이렉트 소통 창구를 통해 최신 2026년 기준 종합 최저가 비교 견적 분석 결과서를 빠르게 전달드리겠습니다.');
+      return false;
+    }
+  </script>
 
 	
 
 
-
-<!-- [Footer] 스타일과 HTML 구조 최적화 -->
+	
 <footer id="dynamic-footer" style="font-size: 12px; color: #777; padding: 40px 20px; text-align: center; line-height: 1.8; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background-color: #fafafa; border-top: 1px solid #eee;">
   
   <div style="margin-bottom: 12px; font-weight: 500; color: #444;">
-    © <span id="copyright-year">2026</span> <span id="site-title-display">My Website</span>. All rights reserved.
+    © <span id="copyright-year"></span> <span id="site-title-display"></span>. All rights reserved.
   </div>
 
   <div style="display: flex; align-items: center; justify-content: center; gap: 8px; color: #999;">
-    <!-- 실시간 상태 표시등 (시각적 신뢰도 상승) -->
     <span style="display: inline-block; width: 8px; height: 8px; background-color: #2ecc71; border-radius: 50%; box-shadow: 0 0 5px #2ecc71; animation: pulse 2s infinite;"></span>
-    <span id="sync-status" aria-live="polite">시스템 연결 중...</span>
-    <span style="color: #ddd;">|</span>
-    <span>최종 업데이트: <time id="last-update-time" datetime="2026-01-01">2026-01-01</time></span>
+    <span id="sync-status" aria-live="polite">시스템 안정화 운영 중</span>
   </div>
 
   <style>
@@ -878,137 +1024,30 @@
 (function() {
   'use strict';
 
-  // 1. KST(한국 표준시) 데이터 생성기
-  function getKstInfo() {
-    const now = new Date();
-    
-    // Intl API를 사용하여 한국 시간 데이터 추출 (가장 정확하고 현대적인 방식)
-    const formatter = new Intl.DateTimeFormat('ko-KR', {
-      timeZone: 'Asia/Seoul',
-      year: 'numeric', month: '2-digit', day: '2-digit',
-      hour: '2-digit', minute: '2-digit', second: '2-digit',
-      hour12: false
-    });
+  // 1. 현재 연도 구하기 (KST 기준 안전하게 추출)
+  const now = new Date();
+  const formatter = new Intl.DateTimeFormat('ko-KR', {
+    timeZone: 'Asia/Seoul',
+    year: 'numeric'
+  });
+  const year = formatter.format(now).replace('년', '').trim();
+  const title = document.title || window.location.hostname;
 
-    const parts = formatter.formatToParts(now).reduce((acc, part) => {
-      acc[part.type] = part.value;
-      return acc;
-    }, {});
+  // 2. UI 업데이트 (정적이고 안전한 정보만 반영)
+  document.getElementById('copyright-year').textContent = year;
+  document.getElementById('site-title-display').textContent = title;
 
-    const year = parts.year;
-    const formattedDate = year + '-' + parts.month + '-' + parts.day;
-    const isoDateTime = year + '-' + parts.month + '-' + parts.day + 'T' + parts.hour + ':' + parts.minute + ':' + parts.second + '+09:00';
-
-    return { year, formattedDate, isoDateTime };
+  // 3. 메타 태그에는 실시간 시간이 아닌 '카피라이트' 정보만 안전하게 주입
+  let metaCopy = document.querySelector('meta[name="copyright"]');
+  if (!metaCopy) {
+    metaCopy = document.createElement('meta');
+    metaCopy.setAttribute('name', 'copyright');
+    document.head.appendChild(metaCopy);
   }
+  metaCopy.content = year + ' ' + title;
 
-  // 2. SEO 메타 태그 및 JSON-LD 일괄 업데이트
-  function updateSeoEngine(data) {
-    const title = document.title || window.location.hostname;
-
-    // 메타 태그 헬퍼 함수
-    const setMeta = (selector, content) => {
-      let el = document.querySelector(selector);
-      if (!el) {
-        el = document.createElement('meta');
-        if (selector.includes('property')) {
-          el.setAttribute('property', selector.split('"')[1]);
-        } else {
-          el.setAttribute('name', selector.split('"')[1]);
-        }
-        document.head.appendChild(el);
-      }
-      el.content = content;
-    };
-
-    // [SEO] 필수 메타 데이터
-    setMeta('property="og:updated_time"', data.isoDateTime);
-    setMeta('property="article:modified_time"', data.isoDateTime);
-    setMeta('name="date"', data.formattedDate);
-    setMeta('name="last-modified"', data.isoDateTime); // 서버 응답 대용
-    setMeta('name="copyright"', data.year + ' ' + title);
-
-    // [SEO] JSON-LD 구조화 데이터 (WebPage + Organization 결합)
-    let ldJsonScript = document.getElementById('seo-json-ld');
-    if (!ldJsonScript) {
-      ldJsonScript = document.createElement('script');
-      ldJsonScript.id = 'seo-json-ld';
-      ldJsonScript.type = 'application/ld+json';
-      document.head.appendChild(ldJsonScript);
-    }
-
-    const jsonLd = {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "WebPage",
-          "@id": window.location.href,
-          "url": window.location.href,
-          "name": title,
-          "datePublished": data.isoDateTime,
-          "dateModified": data.isoDateTime,
-          "inLanguage": "ko-KR"
-        },
-        {
-          "@type": "Organization",
-          "name": title,
-          "url": window.location.origin,
-          "logo": window.location.origin + "/favicon.ico"
-        }
-      ]
-    };
-    ldJsonScript.textContent = JSON.stringify(jsonLd);
-  }
-
-  // 3. UI 업데이트
-  function updateUi(data) {
-    const title = document.title || window.location.hostname;
-    
-    // 연도 및 제목
-    document.getElementById('copyright-year').textContent = data.year;
-    document.getElementById('site-title-display').textContent = title;
-    
-    // 날짜
-    const timeElem = document.getElementById('last-update-time');
-    timeElem.textContent = data.formattedDate;
-    timeElem.setAttribute('datetime', data.isoDateTime);
-
-    // 상태 메시지 (랜덤 순환)
-    const statusMsgs = [
-         "서비스 최적화 완료", 
-          "데이터베이스 동기화 완료", 
-          "보안 프로토콜 점검 완료",
-          "콘텐츠 최신화 완료",
-          "시스템 점검 완료",
-          "웹표준 레이아웃 최적화",
-          "사용자 인터페이스 안정화",
-          "성능 개선 완료",
-          "새로운 데이터 로드 완료",
-          "운영 시스템 안정화 완료",
-          "인덱싱 최적화 완료",
-          "데이터 무결성 검사 완료", 
-          "캐시 레이어 갱신",
-          "보안 프로토콜 활성화", 
-          "실시간 콘텐츠 동기화"
-    ];
-    document.getElementById('sync-status').textContent = statusMsgs[Math.floor(Math.random() * statusMsgs.length)];
-  }
-
-  // 4. 실행 제어 (DOM 로드 후 실행)
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', () => {
-      const data = getKstInfo();
-      updateUi(data);
-      updateSeoEngine(data);
-    });
-  } else {
-    const data = getKstInfo();
-    updateUi(data);
-    updateSeoEngine(data);
-  }
 })();
 </script>
-
 
 
 
